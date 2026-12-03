@@ -1,5 +1,8 @@
 [
   {
+    "id": "BL01",
+    "label": "Agriculture",
+    "uri": "https://w3id.org/bloom/taxonomy/BL01",
     "bloomTaxonomy": "Agriculture",
     "loc": [
       {
@@ -94,6 +97,9 @@
     ]
   },
   {
+    "id": "BL02",
+    "label": "Archaeology, Museology and Classics",
+    "uri": "https://w3id.org/bloom/taxonomy/BL02",
     "bloomTaxonomy": "Archaeology, Museology and Classics",
     "loc": [
       {
@@ -140,6 +146,9 @@
     ]
   },
   {
+    "id": "BL03",
+    "label": "Arts",
+    "uri": "https://w3id.org/bloom/taxonomy/BL03",
     "bloomTaxonomy": "Arts",
     "loc": [
       {
@@ -262,6 +271,9 @@
     ]
   },
   {
+    "id": "BL04",
+    "label": "Biology",
+    "uri": "https://w3id.org/bloom/taxonomy/BL04",
     "bloomTaxonomy": "Biology",
     "loc": [
       {
@@ -458,6 +470,9 @@
     ]
   },
   {
+    "id": "BL05",
+    "label": "Chemistry",
+    "uri": "https://w3id.org/bloom/taxonomy/BL05",
     "bloomTaxonomy": "Chemistry",
     "loc": [
       {
@@ -586,6 +601,9 @@
     ]
   },
   {
+    "id": "BL06",
+    "label": "Computer Science",
+    "uri": "https://w3id.org/bloom/taxonomy/BL06",
     "bloomTaxonomy": "Computer Science",
     "loc": [
       {
@@ -674,6 +692,9 @@
     ]
   },
   {
+    "id": "BL07",
+    "label": "Dentistry",
+    "uri": "https://w3id.org/bloom/taxonomy/BL07",
     "bloomTaxonomy": "Dentistry",
     "loc": [
       {
@@ -727,6 +748,9 @@
     ]
   },
   {
+    "id": "BL08",
+    "label": "Economics and Finance",
+    "uri": "https://w3id.org/bloom/taxonomy/BL08",
     "bloomTaxonomy": "Economics and Finance",
     "loc": [
       {
@@ -849,6 +873,9 @@
     ]
   },
   {
+    "id": "BL09",
+    "label": "Engineering and Technology",
+    "uri": "https://w3id.org/bloom/taxonomy/BL09",
     "bloomTaxonomy": "Engineering and Technology",
     "loc": [
       {
@@ -1131,6 +1158,9 @@
     ]
   },
   {
+    "id": "BL10",
+    "label": "Environmental Science",
+    "uri": "https://w3id.org/bloom/taxonomy/BL10",
     "bloomTaxonomy": "Environmental Science",
     "loc": [
       {
@@ -1210,6 +1240,9 @@
     ]
   },
   {
+    "id": "BL11",
+    "label": "Geology",
+    "uri": "https://w3id.org/bloom/taxonomy/BL11",
     "bloomTaxonomy": "Geology",
     "loc": [
       {
@@ -1289,6 +1322,9 @@
     ]
   },
   {
+    "id": "BL12",
+    "label": "History",
+    "uri": "https://w3id.org/bloom/taxonomy/BL12",
     "bloomTaxonomy": "History",
     "loc": [
       {
@@ -1451,6 +1487,9 @@
     ]
   },
   {
+    "id": "BL13",
+    "label": "Humanities",
+    "uri": "https://w3id.org/bloom/taxonomy/BL13",
     "bloomTaxonomy": "Humanities",
     "loc": [
       {
@@ -1475,6 +1514,9 @@
     "scopus": []
   },
   {
+    "id": "BL14",
+    "label": "Literature and Linguistics",
+    "uri": "https://w3id.org/bloom/taxonomy/BL14",
     "bloomTaxonomy": "Literature and Linguistics",
     "loc": [
       {
@@ -1755,6 +1797,9 @@
     ]
   },
   {
+    "id": "BL15",
+    "label": "Mathematics",
+    "uri": "https://w3id.org/bloom/taxonomy/BL15",
     "bloomTaxonomy": "Mathematics",
     "loc": [
       {
@@ -1880,6 +1925,9 @@
     ]
   },
   {
+    "id": "BL16",
+    "label": "Medicine",
+    "uri": "https://w3id.org/bloom/taxonomy/BL16",
     "bloomTaxonomy": "Medicine",
     "loc": [
       {
@@ -2233,6 +2281,9 @@
     ]
   },
   {
+    "id": "BL17",
+    "label": "Medicine as a profession",
+    "uri": "https://w3id.org/bloom/taxonomy/BL17",
     "bloomTaxonomy": "Medicine as a profession",
     "loc": [
       {
@@ -2336,6 +2387,9 @@
     ]
   },
   {
+    "id": "BL18",
+    "label": "Multidisciplinary",
+    "uri": "https://w3id.org/bloom/taxonomy/BL18",
     "bloomTaxonomy": "Multidisciplinary",
     "loc": [],
     "scopus": [
@@ -2357,6 +2411,9 @@
     ]
   },
   {
+    "id": "BL19",
+    "label": "Neuroscience",
+    "uri": "https://w3id.org/bloom/taxonomy/BL19",
     "bloomTaxonomy": "Neuroscience",
     "loc": [
       {
@@ -2431,6 +2488,9 @@
     ]
   },
   {
+    "id": "BL20",
+    "label": "Nursing",
+    "uri": "https://w3id.org/bloom/taxonomy/BL20",
     "bloomTaxonomy": "Nursing",
     "loc": [
       {
@@ -2570,6 +2630,9 @@
     ]
   },
   {
+    "id": "BL21",
+    "label": "Pharmacology",
+    "uri": "https://w3id.org/bloom/taxonomy/BL21",
     "bloomTaxonomy": "Pharmacology",
     "loc": [
       {
@@ -2618,6 +2681,9 @@
     ]
   },
   {
+    "id": "BL22",
+    "label": "Philosophy and Religion",
+    "uri": "https://w3id.org/bloom/taxonomy/BL22",
     "bloomTaxonomy": "Philosophy and Religion",
     "loc": [
       {
@@ -2677,6 +2743,9 @@
     ]
   },
   {
+    "id": "BL23",
+    "label": "Physics",
+    "uri": "https://w3id.org/bloom/taxonomy/BL23",
     "bloomTaxonomy": "Physics",
     "loc": [
       {
@@ -2771,6 +2840,9 @@
     ]
   },
   {
+    "id": "BL24",
+    "label": "Psychology",
+    "uri": "https://w3id.org/bloom/taxonomy/BL24",
     "bloomTaxonomy": "Psychology",
     "loc": [
       {
@@ -2829,6 +2901,9 @@
     ]
   },
   {
+    "id": "BL25",
+    "label": "Science",
+    "uri": "https://w3id.org/bloom/taxonomy/BL25",
     "bloomTaxonomy": "Science",
     "loc": [
       {
@@ -2841,6 +2916,9 @@
     "scopus": []
   },
   {
+    "id": "BL26",
+    "label": "Social Science",
+    "uri": "https://w3id.org/bloom/taxonomy/BL26",
     "bloomTaxonomy": "Social Science",
     "loc": [
       {
@@ -3127,6 +3205,9 @@
     ]
   },
   {
+    "id": "BL27",
+    "label": "Study of Medicine",
+    "uri": "https://w3id.org/bloom/taxonomy/BL27",
     "bloomTaxonomy": "Study of Medicine",
     "loc": [
       {
@@ -3145,6 +3226,9 @@
     ]
   },
   {
+    "id": "BL28",
+    "label": "Study of Science",
+    "uri": "https://w3id.org/bloom/taxonomy/BL28",
     "bloomTaxonomy": "Study of Science",
     "loc": [
       {
@@ -3163,6 +3247,9 @@
     ]
   },
   {
+    "id": "BL29",
+    "label": "Veterinary",
+    "uri": "https://w3id.org/bloom/taxonomy/BL29",
     "bloomTaxonomy": "Veterinary",
     "loc": [
       {
