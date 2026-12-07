@@ -1,0 +1,2141 @@
+flow,citing_bloom_label,cited_bloom_label,weight
+Incoming,Medicine,Medicine,1245703
+Outgoing,Medicine,Medicine,1017911
+Incoming,Medicine,Biology,592795
+Outgoing,Biology,Biology,578694
+Incoming,Biology,Medicine,574076
+Incoming,Biology,Biology,542144
+Outgoing,Medicine,Biology,517675
+Outgoing,Biology,Medicine,511423
+Outgoing,Physics,Physics,265762
+Incoming,Physics,Physics,246471
+Outgoing,Agriculture,Biology,161964
+Outgoing,Biology,Agriculture,151245
+Outgoing,Chemistry,Chemistry,150294
+Outgoing,Agriculture,Agriculture,146102
+Incoming,Chemistry,Chemistry,133347
+Incoming,Agriculture,Biology,113795
+Incoming,Pharmacology,Medicine,108236
+Outgoing,Geology,Geology,107642
+Outgoing,Medicine,Neuroscience,99072
+Outgoing,Chemistry,Biology,97950
+Incoming,Neuroscience,Medicine,96522
+Outgoing,Neuroscience,Medicine,95488
+Incoming,Biology,Agriculture,93574
+Outgoing,Chemistry,Medicine,92428
+Outgoing,Pharmacology,Medicine,89993
+Incoming,Chemistry,Biology,89426
+Incoming,Agriculture,Agriculture,88960
+Incoming,Medicine,Neuroscience,86010
+Incoming,Chemistry,Medicine,84378
+Incoming,Biology,Multidisciplinary,80552
+Internal,Medicine,Medicine,79367
+Outgoing,Physics,Geology,78694
+Outgoing,Geology,Physics,77281
+Incoming,Geology,Geology,77111
+Incoming,Engineering and Technology,Chemistry,76496
+Incoming,Pharmacology,Biology,75247
+Incoming,Medicine,Multidisciplinary,74456
+Outgoing,Neuroscience,Neuroscience,73863
+Outgoing,Biology,Multidisciplinary,72578
+Outgoing,Pharmacology,Biology,72499
+Outgoing,Engineering and Technology,Engineering and Technology,71662
+Outgoing,Engineering and Technology,Chemistry,71484
+Incoming,Physics,Geology,69883
+Outgoing,Chemistry,Engineering and Technology,69026
+Outgoing,Agriculture,Medicine,67975
+Incoming,Engineering and Technology,Engineering and Technology,67476
+Incoming,Geology,Physics,64490
+Outgoing,Engineering and Technology,Physics,64001
+Outgoing,Economics and Finance,Economics and Finance,63892
+Outgoing,Biology,Chemistry,63363
+Outgoing,Medicine,Multidisciplinary,62094
+Outgoing,Chemistry,Physics,60634
+Incoming,Chemistry,Engineering and Technology,59397
+Incoming,Agriculture,Medicine,56729
+Outgoing,Medicine,Pharmacology,56687
+Outgoing,Medicine,Chemistry,56205
+Outgoing,Environmental Science,Biology,55661
+Outgoing,Biology,Neuroscience,55137
+Incoming,Engineering and Technology,Physics,55065
+Incoming,Biology,Chemistry,55056
+Incoming,Neuroscience,Neuroscience,54905
+Outgoing,Physics,Engineering and Technology,54306
+Outgoing,Neuroscience,Biology,53864
+Incoming,Neuroscience,Biology,53128
+Outgoing,Environmental Science,Environmental Science,52211
+Outgoing,Medicine,Agriculture,51965
+Incoming,Medicine,Chemistry,51182
+Outgoing,Physics,Chemistry,50606
+Internal,Biology,Biology,50260
+Incoming,Engineering and Technology,Medicine,49840
+Incoming,Physics,Engineering and Technology,49698
+Incoming,Physics,Chemistry,47442
+Incoming,Medicine,Pharmacology,46072
+Outgoing,Biology,Environmental Science,45855
+Incoming,Chemistry,Physics,45431
+Outgoing,Environmental Science,Agriculture,45298
+Outgoing,Biology,Pharmacology,45166
+Internal,Physics,Physics,44706
+Internal,Medicine,Biology,44605
+Internal,Biology,Medicine,44398
+Incoming,Biology,Neuroscience,44335
+Incoming,Engineering and Technology,Biology,44172
+Incoming,Multidisciplinary,Medicine,44090
+Incoming,Environmental Science,Biology,43618
+Outgoing,Multidisciplinary,Biology,42979
+Outgoing,Social Science,Social Science,42043
+Outgoing,Engineering and Technology,Medicine,41991
+Incoming,Environmental Science,Environmental Science,41854
+Incoming,Nursing,Medicine,40116
+Outgoing,Agriculture,Environmental Science,39707
+Outgoing,Psychology,Medicine,39690
+Outgoing,Mathematics,Mathematics,39276
+Outgoing,Environmental Science,Medicine,39051
+Outgoing,Engineering and Technology,Biology,38988
+Incoming,Medicine,Agriculture,38503
+Outgoing,Medicine,Psychology,38245
+Incoming,Multidisciplinary,Biology,38188
+Outgoing,Computer Science,Medicine,36802
+Incoming,Environmental Science,Medicine,36694
+Outgoing,Multidisciplinary,Medicine,35797
+Incoming,Biology,Pharmacology,34844
+Outgoing,Psychology,Psychology,34759
+Outgoing,Computer Science,Biology,32509
+Outgoing,Pharmacology,Pharmacology,31941
+Incoming,Computer Science,Medicine,31793
+Incoming,Biology,Environmental Science,30925
+Outgoing,Medicine,Engineering and Technology,30447
+Outgoing,Physics,Medicine,30031
+Incoming,Economics and Finance,Economics and Finance,29933
+Incoming,Psychology,Medicine,29320
+Outgoing,Physics,Biology,29117
+Incoming,Environmental Science,Agriculture,28800
+Incoming,Medicine as a profession,Medicine,28503
+Outgoing,Nursing,Medicine,28159
+Incoming,Medicine,Psychology,27990
+Outgoing,Biology,Engineering and Technology,27885
+Incoming,Physics,Medicine,27824
+Outgoing,Medicine,Environmental Science,27746
+Outgoing,Medicine,Medicine as a profession,27494
+Incoming,Social Science,Medicine,27465
+Incoming,Agriculture,Environmental Science,27457
+Outgoing,Medicine,Physics,27203
+Outgoing,Social Science,Medicine,27043
+Incoming,Computer Science,Biology,27031
+Incoming,Physics,Biology,26211
+Outgoing,Medicine,Nursing,25387
+Outgoing,Medicine as a profession,Medicine,24924
+Incoming,Pharmacology,Pharmacology,24874
+Outgoing,Veterinary,Biology,24600
+Outgoing,Medicine,Social Science,24316
+Incoming,Mathematics,Mathematics,24047
+Incoming,Medicine,Engineering and Technology,23601
+Incoming,Environmental Science,Chemistry,23580
+Outgoing,Environmental Science,Chemistry,23537
+Outgoing,Medicine,Arts,23389
+Outgoing,Economics and Finance,Social Science,23000
+Outgoing,Pharmacology,Chemistry,22965
+Outgoing,Social Science,Economics and Finance,22617
+Outgoing,Chemistry,Environmental Science,22406
+Outgoing,Chemistry,Pharmacology,22288
+Incoming,Medicine,Arts,22071
+Incoming,Medicine,Environmental Science,21998
+Incoming,Medicine,Nursing,21932
+Outgoing,Agriculture,Chemistry,21816
+Incoming,Biology,Arts,21619
+Incoming,Biology,Engineering and Technology,21549
+Outgoing,Biology,Physics,21402
+Outgoing,Veterinary,Medicine,21338
+Outgoing,Biology,Arts,21125
+Incoming,Social Science,Social Science,20943
+Incoming,Medicine,Physics,20734
+Incoming,Chemistry,Pharmacology,20618
+Internal,Chemistry,Chemistry,19867
+Outgoing,Chemistry,Agriculture,19814
+Outgoing,Psychology,Neuroscience,19667
+Incoming,Medicine,Social Science,19415
+Incoming,Psychology,Psychology,19058
+Outgoing,Engineering and Technology,Environmental Science,19031
+Incoming,Biology,Physics,18278
+Incoming,Medicine,Medicine as a profession,18204
+Outgoing,Computer Science,Computer Science,18189
+Incoming,Engineering and Technology,Environmental Science,18154
+Outgoing,Environmental Science,Engineering and Technology,17546
+Incoming,Biology,Study of Science,17451
+Incoming,Agriculture,Chemistry,17133
+Outgoing,Neuroscience,Psychology,16299
+Incoming,Computer Science,Computer Science,16245
+Incoming,Chemistry,Environmental Science,16179
+Incoming,Agriculture,Multidisciplinary,16102
+Outgoing,Social Science,Psychology,15949
+Incoming,Environmental Science,Engineering and Technology,15897
+Incoming,Neuroscience,Multidisciplinary,15761
+Outgoing,Environmental Science,Geology,15747
+Incoming,Pharmacology,Chemistry,15584
+Outgoing,Social Science,Biology,15434
+Outgoing,Agriculture,Multidisciplinary,15411
+Outgoing,Veterinary,Agriculture,15366
+Incoming,Medicine,Study of Science,15356
+Outgoing,Environmental Science,Social Science,15324
+Outgoing,Geology,Biology,15309
+Outgoing,Chemistry,Multidisciplinary,15211
+Outgoing,Biology,Social Science,15097
+Outgoing,Biology,Study of Science,15075
+Outgoing,Psychology,Social Science,15071
+Outgoing,Mathematics,Physics,14579
+Outgoing,Veterinary,Veterinary,14547
+Incoming,Social Science,Biology,14476
+Outgoing,Physics,Mathematics,14338
+Incoming,Mathematics,Physics,14322
+Outgoing,Biology,Geology,14262
+Incoming,Social Science,Economics and Finance,14137
+Outgoing,Medicine,Study of Science,13936
+Incoming,Medicine,Computer Science,13856
+Outgoing,Engineering and Technology,Agriculture,13728
+Outgoing,Biology,Computer Science,13599
+Outgoing,Medicine,Computer Science,13445
+Incoming,Chemistry,Agriculture,13395
+Internal,Agriculture,Biology,13343
+Outgoing,Neuroscience,Multidisciplinary,13262
+Internal,Agriculture,Agriculture,13250
+Internal,Biology,Agriculture,13142
+Incoming,Nursing,Biology,12797
+Outgoing,Social Science,Environmental Science,12792
+Outgoing,Biology,Veterinary,12654
+Incoming,Engineering and Technology,Computer Science,12339
+Incoming,Psychology,Neuroscience,12282
+Incoming,Physics,Mathematics,12222
+Incoming,Veterinary,Biology,12201
+Incoming,Biology,Computer Science,12113
+Outgoing,Pharmacology,Neuroscience,12111
+Outgoing,Dentistry,Dentistry,12087
+Incoming,Computer Science,Engineering and Technology,11765
+Outgoing,Agriculture,Engineering and Technology,11719
+Outgoing,Agriculture,Geology,11646
+Outgoing,Medicine,Mathematics,11566
+Outgoing,Computer Science,Engineering and Technology,11537
+Incoming,Biology,Social Science,11419
+Internal,Geology,Geology,11415
+Outgoing,Biology,Mathematics,11310
+Outgoing,Social Science,Arts,11296
+Incoming,Multidisciplinary,Multidisciplinary,11260
+Outgoing,Environmental Science,Economics and Finance,11227
+Outgoing,Multidisciplinary,Agriculture,11182
+Incoming,Chemistry,Multidisciplinary,11173
+Outgoing,Dentistry,Medicine,11126
+Outgoing,Multidisciplinary,Multidisciplinary,11041
+Incoming,Dentistry,Dentistry,11038
+Outgoing,Geology,Environmental Science,10996
+Incoming,Dentistry,Medicine,10977
+Outgoing,Medicine,Dentistry,10892
+Outgoing,Engineering and Technology,Computer Science,10794
+Outgoing,Computer Science,Mathematics,10791
+Outgoing,Biology,Nursing,10684
+Incoming,Environmental Science,Physics,10660
+Outgoing,Physics,Multidisciplinary,10641
+Outgoing,Geology,Agriculture,10571
+Incoming,Medicine as a profession,Biology,10557
+Outgoing,Multidisciplinary,Neuroscience,10500
+Incoming,Arts,Medicine,10385
+Incoming,Engineering and Technology,Agriculture,10368
+Outgoing,Arts,Medicine,10311
+Internal,Engineering and Technology,Physics,10251
+Incoming,Environmental Science,Social Science,10235
+Incoming,Veterinary,Medicine,10152
+Outgoing,Physics,Computer Science,10134
+Incoming,Engineering and Technology,Mathematics,10107
+Incoming,Social Science,Environmental Science,10061
+Outgoing,Engineering and Technology,Economics and Finance,10044
+Outgoing,Social Science,Agriculture,10042
+Outgoing,Economics and Finance,Mathematics,9972
+Incoming,Neuroscience,Psychology,9955
+Outgoing,Mathematics,Computer Science,9922
+Outgoing,Engineering and Technology,Geology,9896
+Outgoing,Biology,Medicine as a profession,9852
+Incoming,Computer Science,Mathematics,9834
+Incoming,Pharmacology,Neuroscience,9796
+Outgoing,Arts,Arts,9792
+Incoming,Medicine,Dentistry,9714
+Outgoing,Engineering and Technology,Mathematics,9664
+Outgoing,Biology,Psychology,9651
+Outgoing,Economics and Finance,Engineering and Technology,9585
+Outgoing,Agriculture,Social Science,9510
+Incoming,Physics,Multidisciplinary,9485
+Outgoing,Environmental Science,Physics,9480
+Outgoing,Engineering and Technology,Social Science,9456
+Outgoing,Chemistry,Neuroscience,9414
+Incoming,Geology,Biology,9222
+Outgoing,Mathematics,Engineering and Technology,9212
+Outgoing,Computer Science,Chemistry,9109
+Outgoing,Computer Science,Social Science,9106
+Outgoing,Agriculture,Veterinary,9008
+Incoming,Engineering and Technology,Economics and Finance,8981
+Outgoing,Geology,Medicine,8908
+Outgoing,Nursing,Biology,8853
+Incoming,Pharmacology,Multidisciplinary,8827
+Incoming,Engineering and Technology,Pharmacology,8825
+Internal,Physics,Engineering and Technology,8785
+Outgoing,Medicine as a profession,Biology,8725
+Outgoing,Arts,Social Science,8725
+Outgoing,Mathematics,Biology,8714
+Outgoing,Pharmacology,Multidisciplinary,8629
+Incoming,Social Science,Psychology,8615
+Incoming,Economics and Finance,Social Science,8598
+Incoming,Geology,Environmental Science,8568
+Outgoing,Geology,Engineering and Technology,8549
+Incoming,Mathematics,Biology,8539
+Incoming,Environmental Science,Economics and Finance,8523
+Internal,Engineering and Technology,Chemistry,8478
+Incoming,Biology,Nursing,8445
+Incoming,Veterinary,Veterinary,8442
+Outgoing,Medicine as a profession,Medicine as a profession,8429
+Incoming,Agriculture,Engineering and Technology,8417
+Outgoing,Mathematics,Economics and Finance,8374
+Outgoing,Economics and Finance,Environmental Science,8349
+Internal,Physics,Geology,8342
+Internal,Chemistry,Engineering and Technology,8314
+Internal,Chemistry,Medicine,8294
+Outgoing,Pharmacology,Engineering and Technology,8264
+Internal,Geology,Physics,8261
+Outgoing,Engineering and Technology,Multidisciplinary,8113
+Incoming,Biology,Veterinary,8075
+Outgoing,Arts,Biology,8022
+Outgoing,Agriculture,Pharmacology,7953
+Internal,Chemistry,Biology,7912
+Outgoing,Psychology,Arts,7890
+Internal,Engineering and Technology,Engineering and Technology,7858
+Outgoing,Neuroscience,Pharmacology,7813
+Incoming,Computer Science,Physics,7796
+Outgoing,Medicine,Veterinary,7755
+Outgoing,Social Science,Engineering and Technology,7738
+Incoming,Engineering and Technology,Geology,7709
+Incoming,Mathematics,Engineering and Technology,7673
+Incoming,Mathematics,Medicine,7611
+Incoming,Environmental Science,Multidisciplinary,7607
+Internal,Chemistry,Physics,7594
+Outgoing,Engineering and Technology,Pharmacology,7570
+Outgoing,Computer Science,Neuroscience,7511
+Incoming,Computer Science,Chemistry,7506
+Outgoing,Psychology,Biology,7495
+Outgoing,Physics,Environmental Science,7494
+Outgoing,Agriculture,Neuroscience,7361
+Outgoing,Computer Science,Agriculture,7353
+Internal,Medicine,Neuroscience,7321
+Outgoing,Nursing,Nursing,7312
+Incoming,Environmental Science,Geology,7309
+Outgoing,Environmental Science,Multidisciplinary,7303
+Incoming,Veterinary,Agriculture,7195
+Internal,Biology,Chemistry,7177
+Outgoing,Pharmacology,Agriculture,7155
+Internal,Physics,Chemistry,7117
+Outgoing,Computer Science,Physics,7062
+Incoming,Social Science,Agriculture,7061
+Incoming,Chemistry,Computer Science,7059
+Outgoing,Computer Science,Multidisciplinary,7026
+Incoming,Biology,Geology,6969
+Incoming,Mathematics,Computer Science,6967
+Internal,Neuroscience,Medicine,6877
+Incoming,Geology,Medicine,6856
+Internal,Medicine,Chemistry,6842
+Incoming,Physics,Environmental Science,6820
+Internal,Pharmacology,Medicine,6811
+Outgoing,Neuroscience,Arts,6791
+Outgoing,Mathematics,Medicine,6788
+Incoming,Engineering and Technology,Multidisciplinary,6774
+Outgoing,Medicine,Geology,6713
+Incoming,Engineering and Technology,Social Science,6689
+Outgoing,Economics and Finance,Psychology,6460
+Outgoing,Economics and Finance,Medicine,6450
+Outgoing,Psychology,Economics and Finance,6421
+Incoming,Social Science,Engineering and Technology,6404
+Outgoing,Pharmacology,Environmental Science,6394
+Incoming,Multidisciplinary,Agriculture,6364
+Outgoing,Computer Science,Economics and Finance,6357
+Outgoing,Arts,Psychology,6352
+Incoming,Agriculture,Social Science,6335
+Outgoing,Chemistry,Computer Science,6195
+Incoming,Multidisciplinary,Neuroscience,6183
+Incoming,Psychology,Biology,6146
+Incoming,Geology,Agriculture,6127
+Incoming,Arts,Biology,6127
+Outgoing,Environmental Science,Pharmacology,6120
+Outgoing,Medicine,Economics and Finance,6057
+Incoming,Economics and Finance,Medicine,5990
+Internal,Mathematics,Mathematics,5985
+Incoming,Computer Science,Multidisciplinary,5984
+Outgoing,Physics,Agriculture,5923
+Incoming,Neuroscience,Pharmacology,5916
+Outgoing,Geology,Multidisciplinary,5913
+Outgoing,Chemistry,Geology,5850
+Incoming,Psychology,Social Science,5843
+Internal,Physics,Mathematics,5840
+Incoming,Biology,Medicine as a profession,5832
+Outgoing,Economics and Finance,Computer Science,5782
+Incoming,Neuroscience,Arts,5780
+Outgoing,Agriculture,Arts,5774
+Outgoing,Agriculture,Nursing,5770
+Incoming,Medicine,Veterinary,5764
+Outgoing,Social Science,Computer Science,5763
+Incoming,Agriculture,Geology,5745
+Outgoing,Agriculture,Economics and Finance,5672
+Incoming,Chemistry,Neuroscience,5653
+Outgoing,Geology,Chemistry,5609
+Internal,Pharmacology,Biology,5604
+Incoming,Agriculture,Physics,5596
+Incoming,Geology,Engineering and Technology,5592
+Outgoing,Computer Science,Environmental Science,5576
+Outgoing,Social Science,Geology,5573
+Outgoing,Agriculture,Mathematics,5559
+Incoming,Agriculture,Pharmacology,5559
+Internal,Neuroscience,Neuroscience,5545
+Incoming,Multidisciplinary,Chemistry,5510
+Outgoing,Neuroscience,Agriculture,5498
+Outgoing,Agriculture,Physics,5480
+Incoming,Agriculture,Veterinary,5478
+Incoming,Nursing,Nursing,5453
+Incoming,Computer Science,Economics and Finance,5395
+Incoming,Computer Science,Social Science,5353
+Incoming,Medicine as a profession,Medicine as a profession,5305
+Outgoing,Social Science,Mathematics,5302
+Incoming,Economics and Finance,Engineering and Technology,5289
+Incoming,Computer Science,Agriculture,5264
+Outgoing,Agriculture,Computer Science,5236
+Incoming,Physics,Computer Science,5232
+Outgoing,Environmental Science,Arts,5204
+Outgoing,Economics and Finance,Arts,5190
+Incoming,Economics and Finance,Environmental Science,5187
+Incoming,Medicine,Mathematics,5180
+Incoming,Pharmacology,Engineering and Technology,5176
+Incoming,Pharmacology,Agriculture,5173
+Incoming,Environmental Science,Pharmacology,5171
+Incoming,Mathematics,Economics and Finance,5168
+Outgoing,Mathematics,Social Science,5165
+Internal,Medicine,Pharmacology,5137
+Outgoing,Environmental Science,Mathematics,5076
+Outgoing,Chemistry,Arts,5068
+Incoming,Social Science,Computer Science,5025
+Incoming,Biology,Mathematics,5021
+Incoming,Biology,Psychology,5006
+Outgoing,Social Science,Neuroscience,4964
+Incoming,Medicine,Geology,4949
+Outgoing,Environmental Science,Psychology,4911
+Outgoing,Social Science,Chemistry,4906
+Outgoing,Multidisciplinary,Physics,4783
+Outgoing,Pharmacology,Physics,4756
+Internal,Environmental Science,Environmental Science,4728
+Internal,Agriculture,Medicine,4718
+Outgoing,Computer Science,Psychology,4688
+Outgoing,Multidisciplinary,Chemistry,4688
+Incoming,Computer Science,Environmental Science,4671
+Outgoing,Economics and Finance,Agriculture,4646
+Outgoing,Arts,Neuroscience,4599
+Outgoing,Economics and Finance,Biology,4597
+Outgoing,Medicine as a profession,Neuroscience,4552
+Incoming,Agriculture,Neuroscience,4540
+Incoming,Medicine,Economics and Finance,4503
+Outgoing,Neuroscience,Medicine as a profession,4493
+Outgoing,Mathematics,Agriculture,4471
+Outgoing,Geology,Social Science,4446
+Outgoing,Neuroscience,Social Science,4423
+Outgoing,Chemistry,Mathematics,4400
+Incoming,Social Science,Arts,4392
+Incoming,Multidisciplinary,Physics,4378
+Incoming,Economics and Finance,Mathematics,4350
+Internal,Biology,Pharmacology,4349
+Incoming,Economics and Finance,Psychology,4285
+Incoming,Geology,Multidisciplinary,4264
+Outgoing,Geology,Arts,4248
+Outgoing,Multidisciplinary,Social Science,4236
+Outgoing,Social Science,Multidisciplinary,4225
+Outgoing,Biology,Economics and Finance,4214
+Incoming,Chemistry,Arts,4190
+Outgoing,Multidisciplinary,Psychology,4189
+Incoming,Computer Science,Neuroscience,4184
+Internal,Biology,Multidisciplinary,4130
+Outgoing,Agriculture,Psychology,4128
+Outgoing,Engineering and Technology,Arts,4067
+Incoming,Pharmacology,Environmental Science,4062
+Outgoing,Chemistry,Social Science,4044
+Incoming,Social Science,Multidisciplinary,4039
+Incoming,Physics,Agriculture,4036
+Incoming,Agriculture,Computer Science,4029
+Incoming,Neuroscience,Study of Science,4022
+Incoming,Chemistry,Mathematics,4002
+Internal,Environmental Science,Biology,3971
+Incoming,Neuroscience,Chemistry,3960
+Outgoing,Multidisciplinary,Arts,3933
+Internal,Medicine,Agriculture,3918
+Internal,Biology,Neuroscience,3906
+Outgoing,Neuroscience,Study of Science,3900
+Outgoing,Multidisciplinary,Environmental Science,3900
+Outgoing,Environmental Science,Computer Science,3871
+Incoming,Chemistry,Social Science,3849
+Outgoing,Computer Science,Pharmacology,3839
+Incoming,Geology,Chemistry,3834
+Outgoing,Physics,Arts,3811
+Incoming,Dentistry,Biology,3780
+Outgoing,Computer Science,Arts,3777
+Internal,Biology,Environmental Science,3777
+Incoming,Arts,Social Science,3767
+Internal,Pharmacology,Pharmacology,3766
+Incoming,Chemistry,Geology,3715
+Incoming,Engineering and Technology,Neuroscience,3698
+Incoming,Arts,Arts,3691
+Incoming,Agriculture,Arts,3689
+Incoming,Environmental Science,Computer Science,3687
+Outgoing,Engineering and Technology,Neuroscience,3668
+Incoming,Social Science,Mathematics,3655
+Outgoing,Mathematics,Chemistry,3633
+Outgoing,Mathematics,Environmental Science,3622
+Incoming,Medicine as a profession,Neuroscience,3586
+Internal,Medicine,Multidisciplinary,3566
+Outgoing,Chemistry,Study of Science,3562
+Incoming,Social Science,Chemistry,3550
+Internal,Engineering and Technology,Medicine,3526
+Incoming,Agriculture,Nursing,3521
+Internal,Neuroscience,Biology,3484
+Outgoing,Multidisciplinary,Geology,3465
+Incoming,Physics,Arts,3425
+Internal,Economics and Finance,Economics and Finance,3421
+Outgoing,Psychology,Multidisciplinary,3362
+Internal,Environmental Science,Agriculture,3352
+Incoming,Multidisciplinary,Engineering and Technology,3340
+Outgoing,Multidisciplinary,Engineering and Technology,3335
+Incoming,Mathematics,Chemistry,3329
+Incoming,Physics,Pharmacology,3306
+Incoming,Neuroscience,Agriculture,3290
+Incoming,Social Science,Neuroscience,3264
+Incoming,Mathematics,Environmental Science,3256
+Outgoing,Social Science,Literature and Linguistics,3227
+Internal,Agriculture,Environmental Science,3219
+Outgoing,Physics,Neuroscience,3213
+Outgoing,Mathematics,Multidisciplinary,3209
+Incoming,Neuroscience,Social Science,3182
+Incoming,Multidisciplinary,Environmental Science,3181
+Outgoing,Neuroscience,Chemistry,3165
+Incoming,Geology,Social Science,3164
+Incoming,Computer Science,Psychology,3135
+Outgoing,Biology,Dentistry,3131
+Outgoing,Philosophy and Religion,Arts,3118
+Outgoing,Agriculture,Study of Science,3117
+Outgoing,Literature and Linguistics,Social Science,3111
+Incoming,Pharmacology,Physics,3109
+Incoming,Economics and Finance,Biology,3107
+Outgoing,Psychology,Computer Science,3102
+Outgoing,Dentistry,Biology,3087
+Outgoing,Multidisciplinary,Computer Science,3076
+Outgoing,Physics,Pharmacology,3061
+Incoming,Agriculture,Economics and Finance,3043
+Outgoing,Geology,Mathematics,3038
+Incoming,Mathematics,Multidisciplinary,3036
+Internal,Psychology,Psychology,3013
+Outgoing,Arts,Geology,3011
+Incoming,Environmental Science,Mathematics,3003
+Outgoing,Veterinary,Environmental Science,2998
+Outgoing,Study of Science,Biology,2995
+Outgoing,Nursing,Agriculture,2985
+Incoming,Psychology,Multidisciplinary,2961
+Incoming,Medicine,Literature and Linguistics,2947
+Incoming,Multidisciplinary,Arts,2944
+Internal,Environmental Science,Medicine,2937
+Internal,Multidisciplinary,Biology,2927
+Incoming,Psychology,Arts,2911
+Outgoing,Arts,Economics and Finance,2908
+Internal,Medicine,Psychology,2905
+Incoming,Arts,Psychology,2904
+Outgoing,Arts,Philosophy and Religion,2898
+Incoming,Mathematics,Agriculture,2883
+Internal,Engineering and Technology,Biology,2882
+Incoming,Environmental Science,Arts,2864
+Internal,Psychology,Medicine,2859
+Internal,Medicine,Engineering and Technology,2839
+Outgoing,Multidisciplinary,Mathematics,2833
+Internal,Pharmacology,Chemistry,2819
+Incoming,Agriculture,Study of Science,2815
+Outgoing,Physics,Study of Science,2806
+Internal,Physics,Medicine,2805
+Outgoing,Engineering and Technology,Dentistry,2771
+Incoming,Economics and Finance,Agriculture,2752
+Internal,Multidisciplinary,Medicine,2752
+Outgoing,Medicine as a profession,Agriculture,2748
+Outgoing,"Archaeology, Museology and Classics",Arts,2739
+Outgoing,Literature and Linguistics,Medicine,2733
+Incoming,Economics and Finance,Computer Science,2721
+Incoming,Engineering and Technology,Psychology,2703
+Outgoing,Neuroscience,Engineering and Technology,2687
+Incoming,Neuroscience,Medicine as a profession,2680
+Outgoing,Arts,Multidisciplinary,2679
+Incoming,Mathematics,Social Science,2674
+Incoming,Biology,Economics and Finance,2642
+Internal,Biology,Engineering and Technology,2634
+Incoming,Arts,Neuroscience,2626
+Outgoing,Arts,"Archaeology, Museology and Classics",2622
+Outgoing,Multidisciplinary,Pharmacology,2605
+Outgoing,Engineering and Technology,Psychology,2604
+Incoming,Pharmacology,Arts,2591
+Incoming,Psychology,Economics and Finance,2590
+Incoming,Nursing,Agriculture,2582
+Outgoing,Arts,Agriculture,2559
+Incoming,Computer Science,Pharmacology,2558
+Outgoing,Engineering and Technology,Medicine as a profession,2538
+Incoming,Literature and Linguistics,Medicine,2536
+Incoming,Social Science,Geology,2534
+Incoming,Physics,Study of Science,2533
+Incoming,Multidisciplinary,Social Science,2525
+Internal,Computer Science,Medicine,2516
+Outgoing,Psychology,Agriculture,2512
+Outgoing,Environmental Science,Neuroscience,2507
+Outgoing,Social Science,Physics,2501
+Internal,Medicine,Environmental Science,2486
+Internal,Medicine,Physics,2477
+Outgoing,Philosophy and Religion,Philosophy and Religion,2475
+Incoming,Environmental Science,Psychology,2463
+Internal,Chemistry,Pharmacology,2451
+Internal,Mathematics,Physics,2446
+Incoming,Neuroscience,Physics,2425
+Outgoing,"Archaeology, Museology and Classics",Social Science,2425
+Outgoing,Pharmacology,Arts,2424
+Incoming,Study of Science,Medicine,2418
+Outgoing,Medicine,Literature and Linguistics,2416
+Outgoing,Mathematics,Arts,2409
+Internal,Social Science,Social Science,2406
+Outgoing,"Archaeology, Museology and Classics","Archaeology, Museology and Classics",2402
+Outgoing,Neuroscience,Computer Science,2402
+Incoming,Multidisciplinary,Pharmacology,2394
+Outgoing,Study of Science,Medicine,2383
+Internal,Computer Science,Biology,2371
+Incoming,Biology,Dentistry,2363
+Internal,Environmental Science,Chemistry,2354
+Outgoing,Social Science,History,2342
+Outgoing,Psychology,Mathematics,2319
+Incoming,Multidisciplinary,Computer Science,2302
+Outgoing,Physics,Social Science,2287
+Incoming,Physics,Social Science,2284
+Outgoing,Economics and Finance,Multidisciplinary,2274
+Outgoing,Social Science,"Archaeology, Museology and Classics",2254
+Outgoing,Geology,Computer Science,2251
+Internal,Physics,Biology,2241
+Outgoing,Literature and Linguistics,Literature and Linguistics,2212
+Outgoing,Chemistry,Nursing,2209
+Outgoing,Multidisciplinary,Economics and Finance,2180
+Internal,Chemistry,Environmental Science,2177
+Incoming,Computer Science,Arts,2176
+Outgoing,Pharmacology,Social Science,2172
+Outgoing,Multidisciplinary,Study of Science,2166
+Incoming,Social Science,Physics,2163
+Incoming,Nursing,Multidisciplinary,2155
+Incoming,Geology,Arts,2154
+Incoming,Multidisciplinary,Study of Science,2130
+Outgoing,Mathematics,Geology,2127
+Incoming,Chemistry,Study of Science,2120
+Outgoing,Chemistry,Medicine as a profession,2112
+Outgoing,Arts,Environmental Science,2110
+Outgoing,Psychology,Engineering and Technology,2108
+Internal,Agriculture,Chemistry,2106
+Internal,Engineering and Technology,Mathematics,2097
+Incoming,Nursing,Neuroscience,2095
+Outgoing,Neuroscience,Physics,2089
+Outgoing,Psychology,Study of Science,2081
+Internal,Computer Science,Computer Science,2067
+Outgoing,Psychology,Medicine as a profession,2066
+Outgoing,Computer Science,Geology,2064
+Outgoing,Neuroscience,Nursing,2061
+Internal,Biology,Physics,2058
+Incoming,Engineering and Technology,Arts,2056
+Outgoing,Arts,History,2053
+Incoming,Environmental Science,Neuroscience,2046
+Outgoing,Engineering and Technology,Study of Science,2031
+Outgoing,Social Science,Nursing,2030
+Incoming,Study of Science,Biology,2029
+Incoming,Multidisciplinary,Psychology,2028
+Incoming,Medicine as a profession,Agriculture,2014
+Outgoing,Medicine as a profession,Chemistry,2012
+Incoming,Pharmacology,Computer Science,2004
+Incoming,Arts,Multidisciplinary,1994
+Incoming,Multidisciplinary,Mathematics,1989
+Outgoing,Psychology,Literature and Linguistics,1979
+Outgoing,"Archaeology, Museology and Classics",Geology,1978
+Incoming,Pharmacology,Study of Science,1972
+Incoming,Agriculture,Mathematics,1967
+Outgoing,History,Social Science,1958
+Outgoing,Veterinary,Pharmacology,1946
+Incoming,Pharmacology,Nursing,1934
+Outgoing,Computer Science,Medicine as a profession,1930
+Outgoing,Medicine as a profession,Psychology,1930
+Incoming,Physics,Neuroscience,1913
+Incoming,Chemistry,Psychology,1908
+Incoming,Neuroscience,Computer Science,1902
+Outgoing,Geology,"Archaeology, Museology and Classics",1893
+Outgoing,Social Science,Medicine as a profession,1877
+Outgoing,Literature and Linguistics,Psychology,1868
+Outgoing,Arts,Chemistry,1866
+Incoming,Biology,Literature and Linguistics,1863
+Outgoing,Pharmacology,Nursing,1861
+Outgoing,Biology,"Archaeology, Museology and Classics",1845
+Incoming,Engineering and Technology,Medicine as a profession,1834
+Outgoing,Environmental Science,Study of Science,1831
+Outgoing,Social Science,Study of Science,1831
+Internal,Veterinary,Biology,1827
+Outgoing,Pharmacology,Psychology,1825
+Outgoing,Nursing,Neuroscience,1822
+Outgoing,Medicine as a profession,Social Science,1821
+Outgoing,Nursing,Psychology,1805
+Incoming,Multidisciplinary,Geology,1792
+Internal,Social Science,Medicine,1790
+Outgoing,Social Science,Philosophy and Religion,1780
+Incoming,Environmental Science,Study of Science,1776
+Incoming,Multidisciplinary,Economics and Finance,1776
+Outgoing,Psychology,Nursing,1775
+Outgoing,Arts,Physics,1774
+Outgoing,Literature and Linguistics,Biology,1772
+Outgoing,Social Science,Pharmacology,1768
+Outgoing,Pharmacology,Study of Science,1764
+Outgoing,Philosophy and Religion,Social Science,1757
+Incoming,Computer Science,Geology,1741
+Outgoing,History,Arts,1739
+Outgoing,Geology,Study of Science,1738
+Internal,Chemistry,Agriculture,1737
+Incoming,Agriculture,Psychology,1736
+Outgoing,Psychology,Environmental Science,1723
+Outgoing,Pharmacology,Computer Science,1721
+Outgoing,"Archaeology, Museology and Classics",Biology,1721
+Outgoing,Chemistry,Psychology,1718
+Outgoing,Veterinary,Multidisciplinary,1710
+Incoming,Neuroscience,Engineering and Technology,1700
+Internal,Medicine,Social Science,1695
+Incoming,Arts,Economics and Finance,1687
+Internal,Psychology,Neuroscience,1685
+Outgoing,Medicine,"Archaeology, Museology and Classics",1671
+Internal,Medicine as a profession,Medicine,1669
+Incoming,Engineering and Technology,Dentistry,1630
+Outgoing,Physics,Medicine as a profession,1626
+Outgoing,Chemistry,Dentistry,1626
+Incoming,Chemistry,Nursing,1625
+Outgoing,Biology,Literature and Linguistics,1624
+Incoming,Social Science,Pharmacology,1624
+Incoming,Mathematics,Geology,1613
+Outgoing,Neuroscience,Mathematics,1599
+Outgoing,Agriculture,Medicine as a profession,1590
+Incoming,Pharmacology,Social Science,1578
+Outgoing,Neuroscience,Environmental Science,1562
+Internal,Nursing,Medicine,1558
+Outgoing,Arts,Computer Science,1556
+Internal,Engineering and Technology,Environmental Science,1554
+Outgoing,Arts,Mathematics,1553
+Outgoing,Medicine as a profession,Engineering and Technology,1551
+Incoming,Nursing,Psychology,1545
+Internal,Environmental Science,Engineering and Technology,1540
+Outgoing,Literature and Linguistics,Neuroscience,1517
+Incoming,Medicine as a profession,Chemistry,1510
+Outgoing,Arts,Study of Science,1505
+Outgoing,Medicine,Philosophy and Religion,1504
+Outgoing,Mathematics,Psychology,1503
+Outgoing,Economics and Finance,Chemistry,1484
+Internal,Medicine,Medicine as a profession,1479
+Outgoing,Environmental Science,Nursing,1472
+Incoming,Geology,Study of Science,1466
+Internal,Veterinary,Veterinary,1434
+Outgoing,Nursing,Pharmacology,1431
+Incoming,Psychology,Computer Science,1427
+Incoming,Psychology,Pharmacology,1417
+Internal,Neuroscience,Psychology,1416
+Outgoing,Arts,Engineering and Technology,1407
+Incoming,Medicine as a profession,Psychology,1398
+Outgoing,Nursing,Medicine as a profession,1388
+Incoming,Pharmacology,Psychology,1388
+Incoming,Chemistry,Medicine as a profession,1387
+Outgoing,Philosophy and Religion,Medicine,1373
+Outgoing,Nursing,Social Science,1372
+Incoming,Nursing,Pharmacology,1369
+Outgoing,Psychology,Pharmacology,1368
+Outgoing,Medicine as a profession,Nursing,1359
+Outgoing,Mathematics,Neuroscience,1358
+Incoming,Arts,Chemistry,1357
+Outgoing,Nursing,Chemistry,1353
+Internal,Veterinary,Agriculture,1352
+Incoming,Literature and Linguistics,Biology,1349
+Outgoing,Computer Science,Nursing,1349
+Internal,Biology,Computer Science,1335
+Incoming,Arts,Environmental Science,1316
+Outgoing,Environmental Science,"Archaeology, Museology and Classics",1311
+Internal,Biology,Veterinary,1310
+Incoming,Medicine as a profession,Multidisciplinary,1301
+Outgoing,Computer Science,Study of Science,1294
+Outgoing,Multidisciplinary,Medicine as a profession,1293
+Internal,Social Science,Biology,1291
+Incoming,Geology,Computer Science,1291
+Outgoing,Neuroscience,Literature and Linguistics,1289
+Outgoing,Chemistry,Economics and Finance,1284
+Internal,Computer Science,Mathematics,1273
+Incoming,Medicine as a profession,Engineering and Technology,1269
+Incoming,History,Medicine,1266
+Internal,Medicine,Computer Science,1263
+Incoming,Medicine as a profession,Social Science,1262
+Incoming,Neuroscience,Nursing,1261
+Internal,Geology,Biology,1261
+Outgoing,Veterinary,Neuroscience,1260
+Internal,Computer Science,Chemistry,1257
+Internal,Environmental Science,Geology,1256
+Internal,Medicine,Nursing,1249
+Incoming,Geology,Mathematics,1243
+Outgoing,Engineering and Technology,Nursing,1238
+Incoming,Psychology,Agriculture,1236
+Incoming,Nursing,Social Science,1218
+Incoming,Nursing,Chemistry,1215
+Incoming,Agriculture,Medicine as a profession,1205
+Outgoing,Veterinary,Chemistry,1199
+Outgoing,Pharmacology,Medicine as a profession,1180
+Incoming,Arts,Engineering and Technology,1178
+Incoming,Psychology,Environmental Science,1174
+Internal,Biology,Social Science,1171
+Outgoing,Literature and Linguistics,Arts,1159
+Internal,Computer Science,Engineering and Technology,1159
+Incoming,Literature and Linguistics,Social Science,1155
+Internal,Biology,Geology,1154
+Incoming,Arts,Agriculture,1152
+Outgoing,Medicine as a profession,Pharmacology,1150
+Incoming,Social Science,Nursing,1147
+Outgoing,Physics,Dentistry,1146
+Outgoing,Arts,Literature and Linguistics,1146
+Internal,Social Science,Environmental Science,1144
+Incoming,Medicine,Philosophy and Religion,1143
+Outgoing,Physics,Psychology,1143
+Internal,Mathematics,Computer Science,1140
+Internal,Social Science,Psychology,1139
+Internal,Environmental Science,Social Science,1131
+Internal,Engineering and Technology,Geology,1120
+Outgoing,Physics,Economics and Finance,1119
+Incoming,Economics and Finance,Arts,1114
+Incoming,Arts,Computer Science,1105
+Incoming,Economics and Finance,Chemistry,1104
+Outgoing,Computer Science,Literature and Linguistics,1103
+Incoming,Arts,Geology,1102
+Incoming,Engineering and Technology,Nursing,1100
+Outgoing,History,Biology,1094
+Incoming,Economics and Finance,Multidisciplinary,1093
+Incoming,"Archaeology, Museology and Classics",Medicine,1091
+Internal,Engineering and Technology,Agriculture,1090
+Incoming,Philosophy and Religion,Medicine,1089
+Outgoing,Environmental Science,Medicine as a profession,1083
+Outgoing,Psychology,Chemistry,1082
+Outgoing,Study of Science,Arts,1080
+Incoming,Medicine,"Archaeology, Museology and Classics",1079
+Outgoing,"Archaeology, Museology and Classics",Agriculture,1069
+Internal,Engineering and Technology,Computer Science,1067
+Incoming,Chemistry,Economics and Finance,1067
+Internal,Agriculture,Multidisciplinary,1066
+Incoming,Social Science,Medicine as a profession,1063
+Incoming,Medicine as a profession,Nursing,1061
+Incoming,Computer Science,Medicine as a profession,1059
+Internal,Agriculture,Engineering and Technology,1056
+Outgoing,Multidisciplinary,Nursing,1050
+Internal,Agriculture,Veterinary,1046
+Incoming,Chemistry,Dentistry,1041
+Internal,Geology,Environmental Science,1041
+Incoming,Social Science,Literature and Linguistics,1040
+Incoming,Economics and Finance,Physics,1039
+Outgoing,Environmental Science,Veterinary,1039
+Internal,Geology,Engineering and Technology,1037
+Incoming,"Archaeology, Museology and Classics",Biology,1031
+Outgoing,Medicine as a profession,Multidisciplinary,1029
+Incoming,Physics,Psychology,1025
+Incoming,Philosophy and Religion,Arts,1025
+Incoming,Neuroscience,Environmental Science,1024
+Incoming,Arts,Philosophy and Religion,1018
+Incoming,Mathematics,Psychology,1011
+Outgoing,Economics and Finance,History,1006
+Outgoing,Biology,History,1005
+Outgoing,Philosophy and Religion,Psychology,1005
+Internal,Social Science,Economics and Finance,1002
+Outgoing,Nursing,Multidisciplinary,996
+Outgoing,"Archaeology, Museology and Classics",History,992
+Outgoing,Pharmacology,Veterinary,984
+Incoming,Arts,Physics,982
+Incoming,"Archaeology, Museology and Classics",Arts,975
+Outgoing,History,History,975
+Internal,Veterinary,Medicine,969
+Incoming,Medicine as a profession,Pharmacology,967
+Incoming,Psychology,Engineering and Technology,967
+Outgoing,Philosophy and Religion,Biology,960
+Internal,Chemistry,Computer Science,956
+Internal,Mathematics,Engineering and Technology,955
+Internal,Social Science,Agriculture,952
+Internal,Psychology,Social Science,949
+Internal,Computer Science,Physics,943
+Internal,Agriculture,Geology,941
+Incoming,Arts,"Archaeology, Museology and Classics",939
+Outgoing,Agriculture,"Archaeology, Museology and Classics",925
+Incoming,Mathematics,Neuroscience,924
+Incoming,"Archaeology, Museology and Classics",Social Science,915
+Outgoing,Dentistry,Engineering and Technology,915
+Outgoing,Biology,Philosophy and Religion,910
+Outgoing,Study of Science,Multidisciplinary,904
+Outgoing,Pharmacology,Mathematics,897
+Incoming,Literature and Linguistics,Psychology,895
+Internal,Medicine,Arts,894
+Incoming,Psychology,Medicine as a profession,893
+Outgoing,"Archaeology, Museology and Classics",Environmental Science,893
+Incoming,Social Science,"Archaeology, Museology and Classics",891
+Outgoing,Psychology,Physics,890
+Incoming,Pharmacology,Medicine as a profession,885
+Internal,Geology,Agriculture,881
+Outgoing,History,Medicine,875
+Incoming,Veterinary,Environmental Science,875
+Internal,Neuroscience,Multidisciplinary,875
+Outgoing,"Archaeology, Museology and Classics",Medicine,863
+Incoming,Physics,Medicine as a profession,860
+Internal,Multidisciplinary,Multidisciplinary,860
+Outgoing,Economics and Finance,Physics,854
+Outgoing,Study of Science,Neuroscience,853
+Incoming,History,Biology,853
+Outgoing,"Archaeology, Museology and Classics",Chemistry,853
+Incoming,Environmental Science,Veterinary,851
+Incoming,Engineering and Technology,Study of Science,851
+Incoming,"Archaeology, Museology and Classics","Archaeology, Museology and Classics",850
+Internal,Medicine as a profession,Biology,848
+Outgoing,Pharmacology,Geology,845
+Internal,Environmental Science,Physics,843
+Outgoing,Mathematics,Philosophy and Religion,842
+Outgoing,Medicine as a profession,Physics,838
+Internal,Pharmacology,Neuroscience,838
+Incoming,Veterinary,Multidisciplinary,837
+Incoming,Medicine as a profession,Computer Science,836
+Incoming,Social Science,Philosophy and Religion,836
+Incoming,Biology,Philosophy and Religion,827
+Internal,Multidisciplinary,Agriculture,827
+Incoming,Neuroscience,Mathematics,826
+Internal,Economics and Finance,Social Science,819
+Incoming,Philosophy and Religion,Philosophy and Religion,815
+Incoming,Psychology,Chemistry,815
+Incoming,Environmental Science,Nursing,815
+Outgoing,Multidisciplinary,Veterinary,815
+Outgoing,Medicine,History,809
+Outgoing,Geology,Economics and Finance,809
+Internal,Dentistry,Dentistry,808
+Outgoing,History,"Archaeology, Museology and Classics",799
+Internal,Pharmacology,Engineering and Technology,796
+Internal,Engineering and Technology,Pharmacology,796
+Internal,Multidisciplinary,Neuroscience,794
+Outgoing,Study of Science,Physics,788
+Incoming,Computer Science,Study of Science,787
+Incoming,Mathematics,Arts,786
+Outgoing,Economics and Finance,Geology,784
+Outgoing,Economics and Finance,Study of Science,783
+Outgoing,Computer Science,Dentistry,781
+Outgoing,Geology,Pharmacology,781
+Incoming,History,Social Science,779
+Incoming,Dentistry,Engineering and Technology,778
+Incoming,Medicine as a profession,Environmental Science,775
+Outgoing,Veterinary,Social Science,773
+Incoming,Multidisciplinary,Nursing,772
+Outgoing,Mathematics,Study of Science,769
+Incoming,Nursing,Medicine as a profession,759
+Outgoing,Engineering and Technology,"Archaeology, Museology and Classics",749
+Incoming,Social Science,History,749
+Incoming,Study of Science,Multidisciplinary,749
+Incoming,Medicine as a profession,Physics,749
+Incoming,"Archaeology, Museology and Classics",Geology,745
+Internal,Biology,Medicine as a profession,744
+Outgoing,Medicine as a profession,Computer Science,739
+Incoming,Physics,Economics and Finance,737
+Outgoing,Economics and Finance,Nursing,733
+Outgoing,Psychology,Philosophy and Religion,729
+Outgoing,Chemistry,"Archaeology, Museology and Classics",729
+Outgoing,Neuroscience,Economics and Finance,726
+Outgoing,Philosophy and Religion,Mathematics,722
+Incoming,Psychology,Literature and Linguistics,722
+Incoming,Arts,Study of Science,720
+Internal,Medicine,Dentistry,714
+Internal,Computer Science,Agriculture,712
+Internal,Arts,Medicine,711
+Internal,Physics,Computer Science,705
+Incoming,Literature and Linguistics,Literature and Linguistics,705
+Incoming,Physics,Dentistry,702
+Incoming,Multidisciplinary,Medicine as a profession,702
+Incoming,Biology,"Archaeology, Museology and Classics",700
+Internal,Mathematics,Biology,698
+Internal,Biology,Arts,696
+Internal,Physics,Multidisciplinary,696
+Outgoing,Philosophy and Religion,Neuroscience,694
+Internal,Agriculture,Social Science,694
+Incoming,Psychology,Nursing,694
+Incoming,Psychology,Mathematics,692
+Internal,Dentistry,Medicine,692
+Incoming,Literature and Linguistics,Neuroscience,689
+Incoming,Neuroscience,Literature and Linguistics,686
+Outgoing,Veterinary,Engineering and Technology,680
+Internal,Chemistry,Multidisciplinary,676
+Outgoing,History,Economics and Finance,673
+Incoming,Pharmacology,Veterinary,671
+Internal,Geology,Medicine,670
+Internal,Biology,Nursing,670
+Outgoing,Geology,Neuroscience,666
+Incoming,Arts,History,666
+Internal,Social Science,Geology,665
+Outgoing,Medicine as a profession,Environmental Science,657
+Incoming,Neuroscience,Geology,657
+Internal,Biology,Psychology,654
+Incoming,Veterinary,Pharmacology,652
+Internal,Medicine,Veterinary,647
+Incoming,History,Arts,646
+Incoming,Study of Science,Neuroscience,643
+Internal,Social Science,Engineering and Technology,641
+Internal,Biology,Mathematics,640
+Outgoing,Chemistry,Veterinary,639
+Outgoing,Economics and Finance,Neuroscience,638
+Internal,Physics,Environmental Science,636
+Incoming,Philosophy and Religion,Social Science,634
+Outgoing,Literature and Linguistics,Computer Science,631
+Internal,Arts,Arts,630
+Incoming,Geology,Economics and Finance,630
+Incoming,Neuroscience,Economics and Finance,629
+Outgoing,Nursing,Engineering and Technology,625
+Internal,Computer Science,Social Science,622
+Incoming,Computer Science,Nursing,622
+Outgoing,Economics and Finance,Philosophy and Religion,621
+Outgoing,Medicine as a profession,Arts,614
+Incoming,Environmental Science,Medicine as a profession,613
+Incoming,Nursing,Environmental Science,611
+Outgoing,Nursing,Environmental Science,610
+Incoming,Nursing,Computer Science,610
+Outgoing,Environmental Science,History,609
+Incoming,Social Science,Study of Science,603
+Outgoing,Dentistry,Neuroscience,598
+Outgoing,Study of Science,Geology,597
+Incoming,Study of Science,Arts,595
+Outgoing,Philosophy and Religion,Economics and Finance,593
+Internal,Neuroscience,Pharmacology,593
+Outgoing,Engineering and Technology,History,591
+Incoming,Philosophy and Religion,Biology,590
+Internal,Psychology,Biology,589
+Internal,Medicine as a profession,Medicine as a profession,585
+Incoming,Multidisciplinary,Veterinary,580
+Internal,Nursing,Biology,580
+Internal,Medicine,Mathematics,580
+Incoming,Psychology,Physics,579
+Outgoing,"Archaeology, Museology and Classics",Engineering and Technology,579
+Outgoing,Nursing,Arts,577
+Internal,Psychology,Arts,576
+Incoming,Arts,Mathematics,575
+Outgoing,Literature and Linguistics,Chemistry,575
+Outgoing,Mathematics,Pharmacology,571
+Outgoing,Veterinary,Psychology,570
+Outgoing,"Archaeology, Museology and Classics",Multidisciplinary,570
+Incoming,"Archaeology, Museology and Classics",Environmental Science,565
+Internal,Social Science,Arts,565
+Internal,Engineering and Technology,Social Science,565
+Outgoing,"Archaeology, Museology and Classics",Physics,564
+Incoming,Veterinary,Chemistry,560
+Internal,Pharmacology,Environmental Science,559
+Outgoing,Study of Science,Social Science,559
+Outgoing,Computer Science,Philosophy and Religion,558
+Internal,Medicine,Geology,557
+Internal,Environmental Science,Pharmacology,556
+Internal,Arts,Biology,554
+Incoming,Computer Science,Dentistry,552
+Internal,Geology,Chemistry,551
+Outgoing,Neuroscience,Geology,544
+Incoming,Chemistry,Veterinary,543
+Internal,Pharmacology,Agriculture,542
+Outgoing,Agriculture,Literature and Linguistics,541
+Internal,Social Science,Computer Science,540
+Internal,Environmental Science,Economics and Finance,540
+Internal,Pharmacology,Physics,538
+Internal,Chemistry,Neuroscience,536
+Outgoing,History,Chemistry,536
+Incoming,Nursing,Engineering and Technology,534
+Incoming,Pharmacology,Geology,530
+Outgoing,Study of Science,Study of Science,529
+Incoming,Computer Science,Philosophy and Religion,528
+Internal,Multidisciplinary,Chemistry,526
+Incoming,Mathematics,Pharmacology,526
+Internal,Chemistry,Mathematics,525
+Internal,Chemistry,Geology,525
+Internal,Mathematics,Medicine,523
+Incoming,"Archaeology, Museology and Classics",Chemistry,521
+Internal,Economics and Finance,Engineering and Technology,519
+Incoming,Geology,"Archaeology, Museology and Classics",518
+Internal,Agriculture,Pharmacology,516
+Outgoing,Arts,Pharmacology,514
+Internal,Geology,Social Science,511
+Outgoing,Chemistry,History,509
+Incoming,Psychology,Study of Science,505
+Internal,Social Science,Chemistry,504
+Outgoing,Agriculture,History,504
+Incoming,Arts,Pharmacology,503
+Incoming,Veterinary,Neuroscience,502
+Incoming,Philosophy and Religion,Psychology,494
+Internal,Computer Science,Environmental Science,491
+Outgoing,Veterinary,Nursing,490
+Outgoing,Geology,History,488
+Internal,Agriculture,Neuroscience,486
+Outgoing,Arts,Medicine as a profession,483
+Outgoing,Philosophy and Religion,Study of Science,483
+Internal,Agriculture,Economics and Finance,483
+Internal,Agriculture,Physics,482
+Internal,Economics and Finance,Agriculture,480
+Outgoing,Veterinary,Computer Science,480
+Internal,Economics and Finance,Environmental Science,479
+Incoming,Geology,Pharmacology,477
+Internal,Multidisciplinary,Physics,476
+Outgoing,Medicine as a profession,Economics and Finance,475
+Outgoing,Multidisciplinary,"Archaeology, Museology and Classics",475
+Internal,Arts,Social Science,474
+Incoming,Economics and Finance,Neuroscience,473
+Internal,Mathematics,Agriculture,473
+Outgoing,Nursing,Economics and Finance,472
+Outgoing,Study of Science,Chemistry,472
+Internal,Engineering and Technology,Economics and Finance,469
+Outgoing,Economics and Finance,Medicine as a profession,468
+Outgoing,Medicine as a profession,Mathematics,466
+Incoming,Biology,History,463
+Internal,Mathematics,Chemistry,462
+Internal,Arts,Psychology,459
+Outgoing,Multidisciplinary,Literature and Linguistics,458
+Outgoing,Veterinary,Medicine as a profession,455
+Outgoing,Engineering and Technology,Veterinary,454
+Outgoing,Physics,Nursing,448
+Internal,Economics and Finance,Mathematics,446
+Internal,Computer Science,Neuroscience,444
+Outgoing,Mathematics,Literature and Linguistics,443
+Incoming,"Archaeology, Museology and Classics",Engineering and Technology,440
+Outgoing,Study of Science,Philosophy and Religion,437
+Internal,Mathematics,Economics and Finance,436
+Outgoing,Geology,Psychology,434
+Outgoing,Computer Science,History,431
+Outgoing,Physics,"Archaeology, Museology and Classics",430
+Internal,Agriculture,Computer Science,429
+Outgoing,Study of Science,Agriculture,425
+Incoming,Engineering and Technology,Veterinary,425
+Incoming,Dentistry,Neuroscience,422
+Incoming,Pharmacology,Mathematics,422
+Outgoing,Philosophy and Religion,Literature and Linguistics,420
+Internal,Physics,Agriculture,417
+Outgoing,Philosophy and Religion,Computer Science,415
+Outgoing,Literature and Linguistics,Multidisciplinary,413
+Outgoing,Mathematics,Medicine as a profession,413
+Incoming,Computer Science,Literature and Linguistics,411
+Outgoing,Literature and Linguistics,Medicine as a profession,411
+Incoming,Literature and Linguistics,Arts,411
+Outgoing,Computer Science,"Archaeology, Museology and Classics",410
+Incoming,Pharmacology,Economics and Finance,410
+Incoming,Philosophy and Religion,Neuroscience,409
+Outgoing,Neuroscience,Philosophy and Religion,407
+Outgoing,History,Geology,406
+Incoming,Dentistry,Chemistry,401
+Outgoing,History,Engineering and Technology,401
+Outgoing,Veterinary,Arts,400
+Outgoing,Arts,Nursing,400
+Incoming,Geology,Neuroscience,400
+Incoming,Study of Science,Study of Science,400
+Outgoing,Economics and Finance,Literature and Linguistics,399
+Internal,Neuroscience,Agriculture,398
+Incoming,Environmental Science,"Archaeology, Museology and Classics",394
+Incoming,Nursing,Arts,393
+Outgoing,History,Agriculture,392
+Outgoing,Philosophy and Religion,Multidisciplinary,391
+Incoming,Medicine as a profession,Arts,390
+Internal,Nursing,Nursing,389
+Incoming,Arts,Literature and Linguistics,386
+Outgoing,Pharmacology,Economics and Finance,385
+Incoming,History,Economics and Finance,379
+Internal,Neuroscience,Arts,379
+Incoming,Study of Science,Physics,378
+Outgoing,Geology,Nursing,378
+Incoming,History,History,378
+Outgoing,Nursing,Computer Science,377
+Outgoing,Chemistry,Literature and Linguistics,375
+Incoming,Geology,Psychology,374
+Outgoing,Veterinary,Mathematics,374
+Incoming,"Archaeology, Museology and Classics",Agriculture,372
+Incoming,Chemistry,"Archaeology, Museology and Classics",370
+Internal,Arts,Neuroscience,370
+Internal,Social Science,Neuroscience,369
+Internal,Agriculture,Nursing,369
+Outgoing,Dentistry,Chemistry,368
+Outgoing,Medicine as a profession,Literature and Linguistics,368
+Internal,Environmental Science,Computer Science,364
+Internal,Neuroscience,Social Science,364
+Internal,Chemistry,Social Science,360
+Outgoing,Engineering and Technology,Literature and Linguistics,360
+Internal,Computer Science,Multidisciplinary,358
+Internal,Multidisciplinary,Psychology,357
+Incoming,"Archaeology, Museology and Classics",History,357
+Outgoing,Philosophy and Religion,Agriculture,356
+Internal,Computer Science,Pharmacology,352
+Outgoing,History,Multidisciplinary,352
+Incoming,Mathematics,Study of Science,352
+Incoming,Engineering and Technology,"Archaeology, Museology and Classics",352
+Internal,Economics and Finance,Psychology,350
+Internal,Physics,Pharmacology,350
+Internal,Engineering and Technology,Multidisciplinary,350
+Internal,Medicine as a profession,Neuroscience,348
+Outgoing,Veterinary,Economics and Finance,340
+Outgoing,Environmental Science,Literature and Linguistics,340
+Incoming,Literature and Linguistics,Computer Science,340
+Outgoing,Literature and Linguistics,Engineering and Technology,336
+Incoming,Environmental Science,Literature and Linguistics,334
+Incoming,Study of Science,Chemistry,333
+Outgoing,Agriculture,Dentistry,333
+Incoming,Medicine as a profession,Economics and Finance,332
+Incoming,Literature and Linguistics,Multidisciplinary,332
+Outgoing,Economics and Finance,Pharmacology,330
+Incoming,Chemistry,Literature and Linguistics,329
+Outgoing,Nursing,Mathematics,328
+Outgoing,Philosophy and Religion,History,328
+Outgoing,Veterinary,Physics,328
+Incoming,Social Science,Veterinary,328
+Internal,Psychology,Multidisciplinary,328
+Outgoing,Literature and Linguistics,Agriculture,328
+Internal,Pharmacology,Multidisciplinary,327
+Incoming,Psychology,Geology,326
+Outgoing,Study of Science,Economics and Finance,326
+Incoming,History,"Archaeology, Museology and Classics",325
+Internal,Neuroscience,Medicine as a profession,324
+Outgoing,Environmental Science,Dentistry,323
+Internal,Mathematics,Environmental Science,323
+Internal,Environmental Science,Multidisciplinary,322
+Outgoing,Veterinary,Geology,322
+Outgoing,Social Science,Veterinary,319
+Outgoing,Literature and Linguistics,Philosophy and Religion,319
+Incoming,Nursing,Physics,319
+Incoming,Philosophy and Religion,Computer Science,318
+Outgoing,History,Environmental Science,318
+Incoming,Neuroscience,Dentistry,317
+Outgoing,History,Physics,315
+Internal,Medicine as a profession,Agriculture,315
+Incoming,Veterinary,Engineering and Technology,313
+Incoming,Nursing,Economics and Finance,313
+Outgoing,Study of Science,Mathematics,312
+Outgoing,Medicine as a profession,Dentistry,311
+Internal,Multidisciplinary,Engineering and Technology,310
+Incoming,Dentistry,Multidisciplinary,310
+Outgoing,Pharmacology,Dentistry,309
+Internal,Geology,Multidisciplinary,308
+Internal,Environmental Science,Psychology,308
+Outgoing,Agriculture,Philosophy and Religion,307
+Outgoing,Engineering and Technology,Philosophy and Religion,306
+Incoming,Veterinary,Social Science,305
+Outgoing,Psychology,Geology,305
+Internal,Environmental Science,Arts,304
+Incoming,Multidisciplinary,Dentistry,303
+Internal,Biology,Study of Science,302
+Outgoing,Study of Science,Environmental Science,302
+Internal,Medicine,Study of Science,301
+Incoming,"Archaeology, Museology and Classics",Multidisciplinary,299
+Outgoing,Multidisciplinary,History,299
+Outgoing,Multidisciplinary,Philosophy and Religion,299
+Internal,Computer Science,Psychology,297
+Outgoing,Study of Science,Psychology,296
+Incoming,Medicine,History,294
+Outgoing,Computer Science,Veterinary,294
+Incoming,Physics,Nursing,292
+Incoming,History,Chemistry,290
+Internal,Engineering and Technology,Neuroscience,290
+Incoming,Computer Science,Veterinary,290
+Incoming,Psychology,Philosophy and Religion,288
+Outgoing,"Archaeology, Museology and Classics",Computer Science,288
+Internal,Environmental Science,Mathematics,288
+Incoming,Agriculture,Literature and Linguistics,288
+Outgoing,Economics and Finance,"Archaeology, Museology and Classics",286
+Incoming,Veterinary,Geology,284
+Outgoing,Environmental Science,Philosophy and Religion,284
+Internal,Psychology,Economics and Finance,284
+Internal,Social Science,Mathematics,283
+Internal,Neuroscience,Chemistry,281
+Internal,Multidisciplinary,Environmental Science,281
+Outgoing,Neuroscience,Veterinary,280
+Incoming,Pharmacology,Dentistry,278
+Internal,Mathematics,Social Science,276
+Incoming,Medicine as a profession,Dentistry,274
+Incoming,Mathematics,Medicine as a profession,272
+Outgoing,Physics,History,272
+Incoming,Literature and Linguistics,Chemistry,272
+Incoming,Agriculture,"Archaeology, Museology and Classics",272
+Incoming,Economics and Finance,Geology,271
+Outgoing,Dentistry,Multidisciplinary,271
+Incoming,Pharmacology,Literature and Linguistics,267
+Incoming,Medicine as a profession,Mathematics,266
+Internal,Medicine as a profession,Chemistry,265
+Incoming,Engineering and Technology,Literature and Linguistics,262
+Internal,Medicine,Economics and Finance,261
+Internal,Computer Science,Economics and Finance,260
+Outgoing,Neuroscience,Dentistry,260
+Incoming,Environmental Science,Dentistry,259
+Outgoing,Geology,Medicine as a profession,258
+Internal,Economics and Finance,Medicine,257
+Outgoing,Dentistry,Pharmacology,257
+Incoming,"Archaeology, Museology and Classics",Physics,257
+Incoming,Dentistry,Pharmacology,256
+Internal,Literature and Linguistics,Psychology,256
+Outgoing,Nursing,Physics,255
+Outgoing,Philosophy and Religion,Environmental Science,255
+Incoming,Neuroscience,Philosophy and Religion,254
+Incoming,Philosophy and Religion,Mathematics,254
+Outgoing,Philosophy and Religion,Engineering and Technology,254
+Incoming,Chemistry,History,253
+Internal,Dentistry,Biology,253
+Incoming,Study of Science,Psychology,252
+Internal,Social Science,Literature and Linguistics,252
+Incoming,Mathematics,Philosophy and Religion,251
+Outgoing,Literature and Linguistics,Physics,251
+Incoming,Multidisciplinary,Literature and Linguistics,251
+Internal,Literature and Linguistics,Social Science,250
+Internal,Agriculture,Mathematics,249
+Outgoing,Literature and Linguistics,Environmental Science,249
+Outgoing,Dentistry,Social Science,248
+Outgoing,Literature and Linguistics,Geology,247
+Internal,Literature and Linguistics,Medicine,246
+Outgoing,Veterinary,Study of Science,245
+Outgoing,Multidisciplinary,Dentistry,243
+Outgoing,Chemistry,Philosophy and Religion,243
+Internal,Biology,Dentistry,243
+Incoming,Economics and Finance,Nursing,242
+Outgoing,Medicine as a profession,Study of Science,241
+Incoming,Social Science,Dentistry,241
+Outgoing,Psychology,History,240
+Incoming,Engineering and Technology,Philosophy and Religion,239
+Incoming,Neuroscience,Veterinary,238
+Internal,Nursing,Agriculture,238
+Incoming,Engineering and Technology,History,238
+Incoming,Philosophy and Religion,Multidisciplinary,238
+Incoming,Study of Science,Social Science,237
+Incoming,Arts,Nursing,236
+Internal,Psychology,Environmental Science,235
+Incoming,Agriculture,Dentistry,235
+Incoming,Economics and Finance,Pharmacology,235
+Internal,Agriculture,Psychology,233
+Incoming,Study of Science,Agriculture,231
+Incoming,Economics and Finance,Philosophy and Religion,230
+Internal,Medicine,Literature and Linguistics,230
+Outgoing,Social Science,Dentistry,230
+Internal,Physics,Arts,229
+Outgoing,Dentistry,Psychology,229
+Internal,Psychology,Computer Science,229
+Incoming,History,Engineering and Technology,228
+Internal,Study of Science,Biology,227
+Incoming,Philosophy and Religion,Economics and Finance,227
+Internal,Multidisciplinary,Geology,227
+Outgoing,Physics,Literature and Linguistics,227
+Internal,Psychology,Literature and Linguistics,226
+Outgoing,Mathematics,Nursing,225
+Internal,Environmental Science,Neuroscience,225
+Outgoing,Pharmacology,Literature and Linguistics,225
+Internal,Literature and Linguistics,Literature and Linguistics,223
+Internal,Computer Science,Geology,223
+Outgoing,Mathematics,History,221
+Internal,Multidisciplinary,Pharmacology,221
+Internal,Neuroscience,Computer Science,221
+Incoming,History,Environmental Science,221
+Internal,Biology,Economics and Finance,221
+Internal,Arts,Environmental Science,220
+Outgoing,Literature and Linguistics,Mathematics,220
+Incoming,Nursing,Geology,220
+Incoming,History,Geology,215
+Outgoing,History,Philosophy and Religion,215
+Outgoing,Dentistry,Medicine as a profession,214
+Outgoing,Study of Science,History,213
+Internal,Psychology,Agriculture,212
+Internal,Geology,Arts,212
+Incoming,Veterinary,Nursing,212
+Outgoing,Physics,Veterinary,211
+Incoming,Veterinary,Computer Science,210
+Internal,Geology,Mathematics,210
+Outgoing,Physics,Philosophy and Religion,209
+Outgoing,Nursing,Study of Science,208
+Internal,Economics and Finance,Computer Science,208
+Internal,Multidisciplinary,Computer Science,208
+Incoming,"Archaeology, Museology and Classics",Economics and Finance,207
+Internal,Social Science,Medicine as a profession,207
+Incoming,Literature and Linguistics,Economics and Finance,207
+Incoming,Dentistry,Social Science,207
+Internal,Physics,Neuroscience,206
+Outgoing,Psychology,Dentistry,206
+Outgoing,Nursing,Dentistry,206
+Internal,Philosophy and Religion,Arts,205
+Incoming,Literature and Linguistics,Mathematics,204
+Incoming,Dentistry,Agriculture,204
+Internal,Social Science,Physics,204
+Outgoing,"Archaeology, Museology and Classics",Economics and Finance,203
+Internal,Engineering and Technology,Dentistry,203
+Incoming,Environmental Science,History,203
+Incoming,"Archaeology, Museology and Classics",Computer Science,203
+Internal,Multidisciplinary,Social Science,202
+Internal,Neuroscience,Engineering and Technology,200
+Outgoing,Geology,Literature and Linguistics,200
+Internal,Economics and Finance,Biology,200
+Outgoing,History,Psychology,199
+Incoming,Economics and Finance,Medicine as a profession,199
+Outgoing,Study of Science,Computer Science,198
+Internal,Arts,Geology,197
+Incoming,Economics and Finance,History,197
+Internal,Neuroscience,Physics,195
+Internal,Arts,Philosophy and Religion,195
+Internal,Social Science,Pharmacology,193
+Incoming,Dentistry,Physics,193
+Internal,Chemistry,Arts,193
+Internal,Social Science,Multidisciplinary,192
+Incoming,Medicine as a profession,Literature and Linguistics,192
+Outgoing,Literature and Linguistics,Study of Science,191
+Internal,Computer Science,Arts,189
+Internal,Medicine as a profession,Social Science,188
+Internal,Study of Science,Medicine,187
+Internal,Multidisciplinary,Arts,187
+Incoming,Agriculture,History,187
+Incoming,Dentistry,Environmental Science,187
+Internal,Agriculture,Medicine as a profession,186
+Incoming,Geology,Nursing,185
+Incoming,Study of Science,Philosophy and Religion,185
+Outgoing,Dentistry,Physics,185
+Incoming,Mathematics,Dentistry,184
+Outgoing,Study of Science,Engineering and Technology,184
+Incoming,Veterinary,Physics,183
+Outgoing,History,Mathematics,183
+Internal,Chemistry,Medicine as a profession,183
+Incoming,Nursing,Study of Science,183
+Internal,Psychology,Medicine as a profession,182
+Incoming,Philosophy and Religion,Physics,181
+Internal,Philosophy and Religion,Philosophy and Religion,179
+Incoming,Multidisciplinary,Philosophy and Religion,178
+Outgoing,History,Study of Science,178
+Incoming,Arts,Medicine as a profession,177
+Incoming,Study of Science,Engineering and Technology,176
+Incoming,Study of Science,Geology,174
+Internal,Literature and Linguistics,Neuroscience,173
+Internal,Engineering and Technology,Medicine as a profession,171
+Incoming,Literature and Linguistics,Medicine as a profession,171
+Incoming,Philosophy and Religion,Study of Science,170
+Internal,Physics,Social Science,170
+Incoming,Literature and Linguistics,Engineering and Technology,169
+Incoming,Nursing,Mathematics,168
+Incoming,History,Multidisciplinary,168
+Outgoing,Literature and Linguistics,Economics and Finance,166
+Internal,Agriculture,Arts,166
+Incoming,Dentistry,Medicine as a profession,166
+Incoming,Nursing,Dentistry,166
+Incoming,Veterinary,Psychology,165
+Outgoing,Dentistry,Computer Science,164
+Incoming,Dentistry,Computer Science,163
+Outgoing,History,Computer Science,163
+Internal,Arts,Chemistry,163
+Outgoing,Nursing,Geology,162
+Internal,Geology,Computer Science,162
+Outgoing,Literature and Linguistics,History,162
+Incoming,Psychology,Dentistry,161
+Internal,"Archaeology, Museology and Classics",Arts,161
+Incoming,Medicine as a profession,Geology,160
+Internal,Neuroscience,Literature and Linguistics,159
+Incoming,History,Computer Science,159
+Internal,Medicine as a profession,Psychology,158
+Internal,Multidisciplinary,Mathematics,158
+Incoming,Physics,"Archaeology, Museology and Classics",157
+Incoming,Philosophy and Religion,Agriculture,157
+Incoming,Computer Science,History,156
+Internal,Literature and Linguistics,Biology,156
+Incoming,Multidisciplinary,"Archaeology, Museology and Classics",154
+Internal,Arts,"Archaeology, Museology and Classics",154
+Incoming,Science,Medicine,153
+Incoming,History,Agriculture,151
+Internal,Chemistry,Nursing,151
+Incoming,Psychology,Veterinary,150
+Internal,"Archaeology, Museology and Classics","Archaeology, Museology and Classics",150
+Outgoing,Economics and Finance,Veterinary,150
+Internal,Medicine as a profession,Engineering and Technology,150
+Internal,Arts,Multidisciplinary,150
+Internal,Pharmacology,Social Science,147
+Internal,Arts,Computer Science,147
+Internal,Physics,Study of Science,147
+Incoming,Literature and Linguistics,Agriculture,145
+Incoming,Chemistry,Philosophy and Religion,145
+Internal,Pharmacology,Computer Science,145
+Incoming,Geology,History,144
+Outgoing,Philosophy and Religion,Chemistry,144
+Incoming,History,Physics,144
+Outgoing,Pharmacology,"Archaeology, Museology and Classics",144
+Internal,Arts,Agriculture,143
+Incoming,Computer Science,"Archaeology, Museology and Classics",143
+Internal,Engineering and Technology,Arts,142
+Internal,"Archaeology, Museology and Classics",Geology,142
+Incoming,Medicine as a profession,Study of Science,141
+Incoming,Physics,Veterinary,141
+Incoming,Study of Science,Environmental Science,140
+Internal,Nursing,Psychology,140
+Outgoing,Philosophy and Religion,Pharmacology,140
+Internal,Medicine as a profession,Pharmacology,139
+Internal,Arts,Physics,139
+Internal,"Archaeology, Museology and Classics",Biology,138
+Internal,Computer Science,Medicine as a profession,138
+Incoming,Veterinary,Arts,135
+Outgoing,Literature and Linguistics,Nursing,135
+Internal,Psychology,Pharmacology,134
+Internal,Physics,Medicine as a profession,134
+Outgoing,Pharmacology,Philosophy and Religion,134
+Internal,Mathematics,Geology,134
+Internal,Veterinary,Environmental Science,134
+Internal,Engineering and Technology,Psychology,134
+Outgoing,History,Literature and Linguistics,133
+Outgoing,Dentistry,Mathematics,132
+Incoming,Mathematics,Literature and Linguistics,132
+Outgoing,Nursing,Literature and Linguistics,130
+Internal,Social Science,Nursing,130
+Internal,Neuroscience,Environmental Science,130
+Incoming,Literature and Linguistics,Environmental Science,130
+Internal,Mathematics,Multidisciplinary,129
+Outgoing,Medicine as a profession,Veterinary,129
+Incoming,Economics and Finance,Study of Science,129
+Outgoing,History,Neuroscience,127
+Internal,Psychology,Nursing,126
+Internal,Chemistry,Dentistry,125
+Internal,Psychology,Engineering and Technology,124
+Internal,Economics and Finance,Chemistry,124
+Incoming,Medicine as a profession,Veterinary,124
+Outgoing,Dentistry,Agriculture,123
+Internal,Philosophy and Religion,Social Science,123
+Incoming,Agriculture,Philosophy and Religion,123
+Outgoing,Neuroscience,History,121
+Internal,Arts,Mathematics,121
+Internal,Pharmacology,Psychology,121
+Incoming,Study of Science,Pharmacology,121
+Incoming,Physics,History,120
+Internal,"Archaeology, Museology and Classics",Social Science,120
+Internal,Biology,Literature and Linguistics,119
+Outgoing,Nursing,Philosophy and Religion,119
+Incoming,Pharmacology,Philosophy and Religion,117
+Incoming,Nursing,Veterinary,117
+Outgoing,Philosophy and Religion,Nursing,116
+Incoming,Pharmacology,"Archaeology, Museology and Classics",116
+Incoming,Philosophy and Religion,Chemistry,116
+Outgoing,Psychology,Veterinary,116
+Incoming,Science,Biology,115
+Incoming,Literature and Linguistics,Physics,115
+Internal,Social Science,"Archaeology, Museology and Classics",115
+Internal,Medicine as a profession,Physics,114
+Internal,Environmental Science,Veterinary,114
+Internal,Biology,"Archaeology, Museology and Classics",114
+Incoming,Environmental Science,Philosophy and Religion,113
+Internal,Geology,"Archaeology, Museology and Classics",113
+Internal,Literature and Linguistics,Arts,113
+Internal,Chemistry,Economics and Finance,112
+Incoming,Dentistry,Nursing,112
+Internal,Arts,Economics and Finance,112
+Outgoing,Mathematics,Veterinary,112
+Incoming,Mathematics,Nursing,112
+Outgoing,Study of Science,Pharmacology,111
+Incoming,Philosophy and Religion,Environmental Science,111
+Outgoing,"Archaeology, Museology and Classics",Study of Science,110
+Outgoing,"Archaeology, Museology and Classics",Mathematics,109
+Outgoing,Dentistry,Arts,109
+Incoming,Philosophy and Religion,Engineering and Technology,109
+Incoming,Veterinary,Medicine as a profession,108
+Incoming,Dentistry,Psychology,108
+Incoming,Veterinary,Study of Science,108
+Outgoing,Nursing,Veterinary,107
+Internal,Mathematics,Arts,107
+Outgoing,Philosophy and Religion,Physics,106
+Internal,Veterinary,Multidisciplinary,106
+Internal,"Archaeology, Museology and Classics",Environmental Science,105
+Internal,Physics,Dentistry,105
+Internal,Pharmacology,Medicine as a profession,105
+Incoming,Economics and Finance,"Archaeology, Museology and Classics",104
+Internal,Arts,Engineering and Technology,102
+Internal,"Archaeology, Museology and Classics",Chemistry,101
+Incoming,History,Study of Science,101
+Internal,Multidisciplinary,Economics and Finance,100
+Internal,Nursing,Social Science,99
+Incoming,Neuroscience,History,98
+Incoming,Study of Science,Computer Science,98
+Internal,Arts,Literature and Linguistics,98
+Incoming,History,Mathematics,98
+Internal,Chemistry,Psychology,98
+Incoming,Study of Science,Economics and Finance,97
+Outgoing,Mathematics,Dentistry,96
+Internal,Nursing,Neuroscience,95
+Incoming,Geology,Veterinary,95
+Incoming,History,Philosophy and Religion,95
+Incoming,Literature and Linguistics,Philosophy and Religion,95
+Internal,Medicine as a profession,Nursing,94
+Incoming,Philosophy and Religion,History,93
+Incoming,Literature and Linguistics,Pharmacology,93
+Internal,Social Science,Philosophy and Religion,93
+Internal,Arts,History,92
+Incoming,Economics and Finance,Veterinary,92
+Internal,Social Science,History,92
+Incoming,Medicine,Humanities,92
+Incoming,"Archaeology, Museology and Classics",Neuroscience,91
+Outgoing,Pharmacology,History,91
+Internal,Pharmacology,Nursing,91
+Internal,Environmental Science,"Archaeology, Museology and Classics",91
+Internal,Medicine as a profession,Multidisciplinary,90
+Outgoing,Dentistry,Nursing,90
+Internal,Chemistry,Study of Science,90
+Incoming,Physics,Philosophy and Religion,90
+Internal,Neuroscience,Study of Science,90
+Outgoing,Literature and Linguistics,Pharmacology,90
+Internal,Economics and Finance,Arts,90
+Outgoing,Geology,Veterinary,90
+Incoming,Mathematics,History,89
+Internal,Philosophy and Religion,Medicine,89
+Incoming,Philosophy and Religion,Literature and Linguistics,89
+Incoming,Nursing,Philosophy and Religion,89
+Outgoing,Neuroscience,"Archaeology, Museology and Classics",88
+Internal,Veterinary,Neuroscience,88
+Internal,History,Biology,87
+Internal,Biology,Philosophy and Religion,87
+Incoming,Philosophy and Religion,Pharmacology,86
+Outgoing,"Archaeology, Museology and Classics",Literature and Linguistics,85
+Incoming,Nursing,Literature and Linguistics,85
+Incoming,Study of Science,Mathematics,85
+Internal,Environmental Science,Study of Science,85
+Incoming,Multidisciplinary,History,85
+Internal,Economics and Finance,Multidisciplinary,83
+Incoming,Dentistry,Arts,82
+Incoming,History,Neuroscience,82
+Internal,Multidisciplinary,Veterinary,81
+Internal,Literature and Linguistics,Computer Science,80
+Internal,Geology,Study of Science,80
+Internal,Medicine,Philosophy and Religion,79
+Internal,Literature and Linguistics,Medicine as a profession,79
+Incoming,Geology,Medicine as a profession,79
+Internal,Computer Science,Literature and Linguistics,78
+Incoming,Literature and Linguistics,Geology,78
+Internal,Multidisciplinary,Medicine as a profession,77
+Incoming,Science,Chemistry,76
+Outgoing,Geology,Philosophy and Religion,76
+Internal,Medicine,"Archaeology, Museology and Classics",76
+Outgoing,Literature and Linguistics,"Archaeology, Museology and Classics",76
+Internal,Neuroscience,Mathematics,76
+Incoming,Economics and Finance,Literature and Linguistics,75
+Internal,History,Social Science,75
+Internal,Study of Science,Arts,75
+Outgoing,Study of Science,Literature and Linguistics,75
+Internal,Computer Science,Dentistry,75
+Internal,Pharmacology,Arts,75
+Outgoing,Dentistry,Economics and Finance,75
+Internal,Medicine as a profession,Environmental Science,74
+Outgoing,Dentistry,Environmental Science,74
+Incoming,Physics,Literature and Linguistics,73
+Internal,Nursing,Pharmacology,73
+Internal,Economics and Finance,Physics,73
+Internal,Physics,Psychology,73
+Internal,Medicine as a profession,Computer Science,73
+Internal,Geology,Pharmacology,72
+Internal,Veterinary,Pharmacology,71
+Incoming,History,Psychology,71
+Incoming,"Archaeology, Museology and Classics",Study of Science,71
+Incoming,Study of Science,History,70
+Internal,Mathematics,Neuroscience,70
+Incoming,Literature and Linguistics,Nursing,70
+Internal,Nursing,Chemistry,70
+Incoming,Veterinary,Mathematics,70
+Internal,Environmental Science,Nursing,69
+Outgoing,Mathematics,"Archaeology, Museology and Classics",69
+Internal,Study of Science,Neuroscience,68
+Internal,Mathematics,Philosophy and Religion,68
+Incoming,Literature and Linguistics,Study of Science,68
+Internal,Multidisciplinary,Nursing,67
+Internal,Environmental Science,Medicine as a profession,67
+Internal,Multidisciplinary,Study of Science,67
+Internal,Psychology,Mathematics,67
+Internal,Study of Science,Physics,66
+Internal,Environmental Science,Literature and Linguistics,66
+Outgoing,Psychology,"Archaeology, Museology and Classics",66
+Internal,Biology,History,66
+Internal,Neuroscience,Nursing,66
+Outgoing,History,Medicine as a profession,65
+Incoming,Dentistry,Study of Science,65
+Outgoing,Economics and Finance,Dentistry,65
+Incoming,Mathematics,Veterinary,65
+Outgoing,Study of Science,Medicine as a profession,65
+Internal,Mathematics,Psychology,65
+Outgoing,Philosophy and Religion,Medicine as a profession,64
+Outgoing,Medicine,Humanities,64
+Internal,History,Arts,64
+Internal,Philosophy and Religion,Mathematics,64
+Internal,Pharmacology,Geology,64
+Outgoing,Geology,Dentistry,63
+Internal,Chemistry,Literature and Linguistics,63
+Internal,"Archaeology, Museology and Classics",Engineering and Technology,63
+Internal,Nursing,Medicine as a profession,63
+Outgoing,"Archaeology, Museology and Classics",Psychology,63
+Incoming,"Archaeology, Museology and Classics",Psychology,62
+Incoming,Economics and Finance,Dentistry,62
+Internal,Veterinary,Chemistry,62
+Internal,Physics,Economics and Finance,61
+Internal,Dentistry,Engineering and Technology,61
+Internal,Engineering and Technology,Nursing,60
+Outgoing,Dentistry,Study of Science,60
+Incoming,Veterinary,Economics and Finance,60
+Internal,Arts,Study of Science,59
+Internal,"Archaeology, Museology and Classics",Medicine,59
+Internal,Literature and Linguistics,Chemistry,59
+Internal,Philosophy and Religion,Biology,58
+Internal,Pharmacology,Veterinary,57
+Internal,Computer Science,Nursing,57
+Outgoing,Veterinary,Dentistry,57
+Incoming,Neuroscience,"Archaeology, Museology and Classics",57
+Internal,"Archaeology, Museology and Classics",Physics,56
+Internal,Chemistry,"Archaeology, Museology and Classics",56
+Incoming,Science,Agriculture,56
+Internal,Psychology,Chemistry,56
+Outgoing,Literature and Linguistics,Veterinary,56
+Outgoing,Medicine as a profession,Geology,56
+Internal,Nursing,Multidisciplinary,55
+Internal,Chemistry,Veterinary,55
+Incoming,Psychology,"Archaeology, Museology and Classics",54
+Incoming,Philosophy and Religion,Nursing,54
+Incoming,Science,Physics,54
+Incoming,Dentistry,Mathematics,54
+Incoming,Arts,Dentistry,53
+Outgoing,"Archaeology, Museology and Classics",Pharmacology,53
+Outgoing,Medicine as a profession,Philosophy and Religion,53
+Outgoing,Study of Science,Nursing,53
+Internal,Neuroscience,Economics and Finance,53
+Internal,Neuroscience,Geology,52
+Incoming,Psychology,History,51
+Internal,Psychology,Physics,51
+Internal,Agriculture,Study of Science,51
+Internal,History,Medicine,51
+Internal,Dentistry,Neuroscience,50
+Internal,Engineering and Technology,Study of Science,50
+Incoming,Science,Environmental Science,49
+Internal,Mathematics,Pharmacology,49
+Internal,"Archaeology, Museology and Classics",Agriculture,49
+Internal,Medicine as a profession,Literature and Linguistics,49
+Outgoing,Arts,Dentistry,48
+Internal,History,Chemistry,48
+Outgoing,Veterinary,Literature and Linguistics,47
+Incoming,Geology,Literature and Linguistics,47
+Internal,Study of Science,Multidisciplinary,47
+Incoming,History,Literature and Linguistics,47
+Outgoing,Veterinary,History,46
+Internal,Philosophy and Religion,Psychology,46
+Incoming,"Archaeology, Museology and Classics",Mathematics,46
+Internal,Arts,Medicine as a profession,45
+Internal,Nursing,Environmental Science,45
+Outgoing,Biology,Humanities,44
+Incoming,Arts,Veterinary,44
+Incoming,Pharmacology,History,44
+Internal,Neuroscience,Dentistry,44
+Incoming,History,Dentistry,44
+Incoming,Philosophy and Religion,Geology,43
+Outgoing,History,Pharmacology,43
+Internal,Pharmacology,Mathematics,43
+Outgoing,Study of Science,"Archaeology, Museology and Classics",43
+Incoming,"Archaeology, Museology and Classics",Pharmacology,42
+Incoming,Veterinary,Literature and Linguistics,42
+Internal,Engineering and Technology,"Archaeology, Museology and Classics",42
+Incoming,Dentistry,Economics and Finance,42
+Internal,"Archaeology, Museology and Classics",Computer Science,42
+Internal,Study of Science,Chemistry,41
+Internal,Veterinary,Social Science,41
+Outgoing,"Archaeology, Museology and Classics",Neuroscience,41
+Internal,Arts,Pharmacology,41
+Internal,Agriculture,"Archaeology, Museology and Classics",40
+Internal,Geology,Nursing,40
+Incoming,Humanities,Medicine,40
+Internal,Psychology,Philosophy and Religion,40
+Internal,"Archaeology, Museology and Classics",History,40
+Outgoing,Philosophy and Religion,Geology,40
+Incoming,Study of Science,Nursing,40
+Internal,Computer Science,Philosophy and Religion,39
+Incoming,History,Pharmacology,39
+Internal,Philosophy and Religion,Computer Science,39
+Incoming,Veterinary,Dentistry,39
+Internal,Engineering and Technology,Veterinary,39
+Internal,Geology,Neuroscience,39
+Outgoing,Philosophy and Religion,"Archaeology, Museology and Classics",39
+Internal,Economics and Finance,Veterinary,39
+Internal,History,Engineering and Technology,39
+Internal,Medicine as a profession,Arts,38
+Outgoing,Nursing,History,38
+Internal,Nursing,Engineering and Technology,38
+Internal,Psychology,Study of Science,37
+Outgoing,Humanities,Medicine,37
+Internal,Study of Science,Agriculture,37
+Incoming,Science,Engineering and Technology,37
+Outgoing,Biology,Science,37
+Incoming,Study of Science,Medicine as a profession,36
+Internal,Study of Science,Geology,36
+Internal,Philosophy and Religion,Economics and Finance,36
+Internal,Computer Science,"Archaeology, Museology and Classics",36
+Internal,History,Geology,36
+Internal,Multidisciplinary,Literature and Linguistics,36
+Incoming,Medicine as a profession,Philosophy and Religion,36
+Internal,Veterinary,Economics and Finance,36
+Outgoing,Veterinary,Philosophy and Religion,35
+Internal,Study of Science,Philosophy and Religion,35
+Incoming,Geology,Philosophy and Religion,35
+Internal,Literature and Linguistics,Environmental Science,35
+Outgoing,"Archaeology, Museology and Classics",Philosophy and Religion,35
+Internal,Literature and Linguistics,Engineering and Technology,34
+Incoming,Literature and Linguistics,History,34
+Internal,Medicine as a profession,Dentistry,34
+Internal,Study of Science,Study of Science,34
+Internal,Dentistry,Medicine as a profession,34
+Internal,History,History,34
+Internal,History,Economics and Finance,33
+Incoming,Literature and Linguistics,Dentistry,32
+Internal,Study of Science,Environmental Science,32
+Internal,Literature and Linguistics,Mathematics,31
+Internal,Literature and Linguistics,Multidisciplinary,31
+Internal,Economics and Finance,Geology,31
+Internal,Literature and Linguistics,Nursing,31
+Internal,Study of Science,Social Science,31
+Outgoing,Medicine as a profession,History,31
+Internal,Environmental Science,History,31
+Internal,Physics,"Archaeology, Museology and Classics",31
+Incoming,Humanities,Biology,31
+Internal,Mathematics,Medicine as a profession,30
+Internal,Pharmacology,Study of Science,30
+Internal,Engineering and Technology,Literature and Linguistics,30
+Internal,Economics and Finance,Neuroscience,30
+Outgoing,Agriculture,Science,30
+Outgoing,Nursing,"Archaeology, Museology and Classics",29
+Internal,Philosophy and Religion,Neuroscience,29
+Internal,Social Science,Veterinary,29
+Outgoing,History,Nursing,29
+Internal,History,"Archaeology, Museology and Classics",29
+Internal,Physics,Veterinary,29
+Internal,Economics and Finance,History,28
+Internal,Geology,Veterinary,28
+Internal,Geology,Economics and Finance,28
+Internal,Medicine,History,28
+Outgoing,Arts,Veterinary,27
+Internal,Nursing,Computer Science,27
+Internal,Veterinary,Nursing,27
+Internal,Philosophy and Religion,Literature and Linguistics,27
+Internal,Veterinary,Engineering and Technology,27
+Internal,Literature and Linguistics,Geology,27
+Outgoing,Dentistry,History,27
+Internal,History,Environmental Science,27
+Internal,Literature and Linguistics,Physics,27
+Incoming,Mathematics,"Archaeology, Museology and Classics",26
+Internal,Nursing,Literature and Linguistics,26
+Internal,Pharmacology,Dentistry,26
+Internal,Nursing,Economics and Finance,26
+Internal,Mathematics,Literature and Linguistics,26
+Internal,Chemistry,History,26
+Internal,Geology,Psychology,26
+Incoming,Geology,Dentistry,26
+Internal,Literature and Linguistics,Philosophy and Religion,26
+Internal,Computer Science,History,26
+Internal,Philosophy and Religion,Study of Science,25
+Internal,Philosophy and Religion,Agriculture,25
+Internal,History,Mathematics,24
+Internal,Agriculture,History,24
+Internal,Economics and Finance,Medicine as a profession,24
+Internal,Study of Science,Psychology,24
+Internal,Geology,History,24
+Internal,Medicine as a profession,Mathematics,24
+Incoming,Science,Computer Science,23
+Incoming,Study of Science,Literature and Linguistics,23
+Internal,Study of Science,Mathematics,23
+Internal,Engineering and Technology,History,23
+Internal,Psychology,Geology,23
+Internal,History,Physics,23
+Internal,Veterinary,Psychology,23
+Incoming,Medicine as a profession,History,22
+Internal,Literature and Linguistics,Agriculture,22
+Outgoing,Engineering and Technology,Science,22
+Internal,Neuroscience,Veterinary,22
+Internal,Psychology,Dentistry,22
+Internal,Physics,Nursing,22
+Internal,Nursing,Geology,22
+Internal,Social Science,Study of Science,22
+Internal,Study of Science,Economics and Finance,21
+Outgoing,Veterinary,"Archaeology, Museology and Classics",21
+Outgoing,Environmental Science,Science,21
+Internal,Multidisciplinary,"Archaeology, Museology and Classics",21
+Internal,Nursing,Arts,21
+Incoming,"Archaeology, Museology and Classics",Nursing,21
+Internal,Philosophy and Religion,Multidisciplinary,21
+Outgoing,Medicine,Science,21
+Internal,History,Computer Science,20
+Internal,Agriculture,Literature and Linguistics,20
+Internal,Philosophy and Religion,History,20
+Incoming,History,Nursing,20
+Internal,Computer Science,Veterinary,20
+Incoming,Philosophy and Religion,Medicine as a profession,20
+Internal,Agriculture,Philosophy and Religion,19
+Internal,Psychology,Veterinary,19
+Outgoing,Chemistry,Science,19
+Internal,Neuroscience,Philosophy and Religion,19
+Internal,Medicine,Humanities,19
+Internal,Chemistry,Philosophy and Religion,19
+Internal,Multidisciplinary,Philosophy and Religion,18
+Outgoing,"Archaeology, Museology and Classics",Nursing,18
+Incoming,"Archaeology, Museology and Classics",Literature and Linguistics,18
+Internal,Veterinary,Computer Science,18
+Internal,Veterinary,Geology,18
+Internal,Agriculture,Dentistry,18
+Internal,"Archaeology, Museology and Classics",Multidisciplinary,18
+Internal,Pharmacology,Literature and Linguistics,18
+Internal,Pharmacology,"Archaeology, Museology and Classics",18
+Outgoing,"Archaeology, Museology and Classics",Medicine as a profession,18
+Internal,Nursing,Physics,17
+Internal,Arts,Nursing,17
+Outgoing,Dentistry,Geology,17
+Internal,Economics and Finance,Nursing,17
+Internal,History,Agriculture,17
+Incoming,Biology,Humanities,17
+Internal,Dentistry,Social Science,17
+Internal,Dentistry,Physics,17
+Internal,Dentistry,Chemistry,17
+Incoming,Chemistry,Humanities,17
+Internal,Dentistry,Computer Science,16
+Internal,Dentistry,Agriculture,16
+Incoming,Science,Geology,16
+Internal,Philosophy and Religion,Environmental Science,15
+Outgoing,Literature and Linguistics,Dentistry,15
+Outgoing,Science,Medicine,15
+Incoming,Dentistry,Geology,15
+Incoming,Engineering and Technology,Humanities,15
+Internal,Mathematics,History,15
+Internal,Study of Science,History,15
+Internal,Mathematics,Veterinary,14
+Internal,Pharmacology,Economics and Finance,14
+Internal,Environmental Science,Philosophy and Religion,14
+Internal,Mathematics,Dentistry,14
+Internal,Social Science,Dentistry,14
+Internal,Computer Science,Study of Science,14
+Internal,Dentistry,Multidisciplinary,14
+Internal,Dentistry,Pharmacology,14
+Internal,Medicine as a profession,Economics and Finance,14
+Incoming,History,Veterinary,14
+Internal,Multidisciplinary,Dentistry,13
+Internal,Geology,Literature and Linguistics,13
+Outgoing,Dentistry,Veterinary,13
+Internal,Veterinary,Medicine as a profession,13
+Incoming,Science,Social Science,13
+Internal,Physics,Literature and Linguistics,13
+Internal,Physics,History,13
+Incoming,Veterinary,Philosophy and Religion,13
+Internal,Economics and Finance,"Archaeology, Museology and Classics",12
+Incoming,Science,Pharmacology,12
+Internal,Study of Science,Engineering and Technology,12
+Internal,Medicine as a profession,Veterinary,12
+Outgoing,Dentistry,Literature and Linguistics,12
+Incoming,Science,Multidisciplinary,12
+Internal,Dentistry,Environmental Science,12
+Incoming,Literature and Linguistics,"Archaeology, Museology and Classics",12
+Internal,Dentistry,Mathematics,12
+Internal,Engineering and Technology,Philosophy and Religion,12
+Internal,Study of Science,Computer Science,12
+Outgoing,Study of Science,Dentistry,12
+Outgoing,Medicine as a profession,"Archaeology, Museology and Classics",11
+Incoming,History,Medicine as a profession,11
+Internal,Mathematics,Study of Science,11
+Outgoing,"Archaeology, Museology and Classics",Dentistry,11
+Internal,Physics,Philosophy and Religion,11
+Outgoing,Humanities,Biology,11
+Incoming,Dentistry,Veterinary,11
+Outgoing,Multidisciplinary,Science,11
+Internal,"Archaeology, Museology and Classics",Economics and Finance,11
+Incoming,Science,Neuroscience,10
+Internal,Multidisciplinary,History,10
+Internal,Literature and Linguistics,Pharmacology,10
+Incoming,Nursing,"Archaeology, Museology and Classics",10
+Incoming,"Archaeology, Museology and Classics",Philosophy and Religion,10
+Internal,Study of Science,Pharmacology,10
+Outgoing,Physics,Science,10
+Internal,Veterinary,Physics,10
+Internal,Economics and Finance,Literature and Linguistics,10
+Internal,"Archaeology, Museology and Classics",Neuroscience,10
+Incoming,Science,Economics and Finance,9
+Internal,Geology,Medicine as a profession,9
+Internal,Psychology,History,9
+Internal,"Archaeology, Museology and Classics",Mathematics,9
+Outgoing,Social Science,Science,9
+Outgoing,Science,Science,8
+Outgoing,Study of Science,Veterinary,8
+Outgoing,Computer Science,Science,8
+Internal,Nursing,Mathematics,8
+Internal,Nursing,Veterinary,8
+Incoming,Nursing,History,8
+Internal,History,Neuroscience,8
+Internal,Environmental Science,Dentistry,8
+Internal,History,Study of Science,8
+Incoming,Study of Science,Veterinary,8
+Internal,Dentistry,Psychology,8
+Internal,Economics and Finance,Dentistry,8
+Outgoing,History,Dentistry,8
+Incoming,Philosophy and Religion,Veterinary,8
+Internal,Economics and Finance,Study of Science,7
+Internal,History,Multidisciplinary,7
+Internal,Medicine as a profession,Geology,7
+Outgoing,Chemistry,Humanities,7
+Internal,Philosophy and Religion,Engineering and Technology,7
+Outgoing,Engineering and Technology,Humanities,7
+Internal,History,Philosophy and Religion,7
+Incoming,Literature and Linguistics,Veterinary,7
+Internal,Arts,Veterinary,7
+Incoming,Science,Mathematics,7
+Internal,Nursing,Dentistry,7
+Incoming,Veterinary,History,7
+Internal,Pharmacology,Philosophy and Religion,7
+Incoming,Humanities,Economics and Finance,7
+Incoming,Philosophy and Religion,"Archaeology, Museology and Classics",7
+Internal,Literature and Linguistics,History,7
+Internal,Humanities,Medicine,7
+Internal,Economics and Finance,Pharmacology,7
+Internal,Study of Science,Literature and Linguistics,7
+Incoming,Medicine as a profession,"Archaeology, Museology and Classics",7
+Outgoing,Dentistry,Philosophy and Religion,7
+Internal,Neuroscience,History,6
+Incoming,"Archaeology, Museology and Classics",Veterinary,6
+Internal,Philosophy and Religion,Chemistry,6
+Outgoing,Social Science,Humanities,6
+Incoming,Science,Dentistry,6
+Internal,Literature and Linguistics,Study of Science,6
+Internal,Economics and Finance,Philosophy and Religion,6
+Incoming,Humanities,Social Science,6
+Outgoing,History,Veterinary,6
+Outgoing,Arts,Humanities,6
+Incoming,Dentistry,History,6
+Internal,"Archaeology, Museology and Classics",Pharmacology,6
+Outgoing,Science,Biology,6
+Internal,Veterinary,Mathematics,6
+Incoming,Science,Psychology,6
+Incoming,Science,Arts,6
+Internal,"Archaeology, Museology and Classics",Literature and Linguistics,5
+Outgoing,Pharmacology,Science,5
+Internal,Philosophy and Religion,Geology,5
+Internal,Science,Philosophy and Religion,5
+Internal,Science,Arts,5
+Outgoing,"Archaeology, Museology and Classics",Veterinary,5
+Internal,Philosophy and Religion,Nursing,5
+Internal,Philosophy and Religion,Pharmacology,5
+Incoming,"Archaeology, Museology and Classics",Dentistry,5
+Incoming,Science,Veterinary,5
+Outgoing,Philosophy and Religion,Veterinary,5
+Internal,History,Literature and Linguistics,5
+Internal,Medicine as a profession,Study of Science,5
+Internal,"Archaeology, Museology and Classics",Psychology,5
+Incoming,Pharmacology,Humanities,5
+Outgoing,Physics,Humanities,5
+Incoming,Science,Nursing,5
+Internal,History,Pharmacology,5
+Internal,Veterinary,Arts,5
+Internal,Literature and Linguistics,Economics and Finance,5
+Incoming,Humanities,Neuroscience,4
+Incoming,Philosophy and Religion,Dentistry,4
+Incoming,Humanities,Multidisciplinary,4
+Outgoing,"Archaeology, Museology and Classics",Humanities,4
+Internal,Study of Science,Medicine as a profession,4
+Internal,Mathematics,"Archaeology, Museology and Classics",4
+Internal,Medicine as a profession,Philosophy and Religion,4
+Incoming,Humanities,Agriculture,4
+Outgoing,Science,Computer Science,4
+Incoming,Dentistry,Literature and Linguistics,4
+Internal,History,Psychology,4
+Incoming,Humanities,Arts,4
+Incoming,Study of Science,Dentistry,4
+Internal,Nursing,Philosophy and Religion,4
+Outgoing,Medicine as a profession,Science,4
+Outgoing,Computer Science,Humanities,4
+Incoming,Study of Science,"Archaeology, Museology and Classics",4
+Outgoing,Mathematics,Science,4
+Outgoing,Geology,Science,3
+Outgoing,Neuroscience,Humanities,3
+Internal,Humanities,Biology,3
+Outgoing,Science,Social Science,3
+Incoming,Veterinary,"Archaeology, Museology and Classics",3
+Outgoing,Agriculture,Humanities,3
+Internal,Veterinary,Study of Science,3
+Internal,Study of Science,Veterinary,3
+Internal,Arts,Dentistry,3
+Incoming,Humanities,Environmental Science,3
+Incoming,Humanities,Engineering and Technology,3
+Incoming,Science,Study of Science,3
+Incoming,Humanities,Dentistry,3
+Incoming,Computer Science,Humanities,3
+Incoming,Science,Philosophy and Religion,3
+Internal,Biology,Humanities,3
+Outgoing,Multidisciplinary,Humanities,3
+Outgoing,Dentistry,"Archaeology, Museology and Classics",3
+Internal,Dentistry,Study of Science,3
+Internal,Dentistry,Arts,3
+Internal,Dentistry,Nursing,3
+Internal,Philosophy and Religion,Medicine as a profession,3
+Incoming,Dentistry,Philosophy and Religion,3
+Internal,Science,Study of Science,3
+Internal,History,Medicine as a profession,3
+Internal,Science,Computer Science,3
+Outgoing,Psychology,Science,3
+Internal,Psychology,"Archaeology, Museology and Classics",2
+Internal,Science,Social Science,2
+Internal,Chemistry,Humanities,2
+Outgoing,Humanities,Chemistry,2
+Internal,Philosophy and Religion,Physics,2
+Outgoing,Veterinary,Science,2
+Internal,Study of Science,Dentistry,2
+Outgoing,Humanities,Engineering and Technology,2
+Incoming,"Archaeology, Museology and Classics",Medicine as a profession,2
+Incoming,Environmental Science,Humanities,2
+Outgoing,Medicine as a profession,Humanities,2
+Outgoing,Science,Environmental Science,2
+Outgoing,Science,Multidisciplinary,2
+Internal,Geology,Dentistry,2
+Incoming,Humanities,Computer Science,2
+Outgoing,Arts,Science,2
+Outgoing,Environmental Science,Humanities,2
+Outgoing,Neuroscience,Science,2
+Outgoing,Science,Arts,2
+Outgoing,Science,Chemistry,2
+Outgoing,Science,Engineering and Technology,2
+Internal,Pharmacology,History,2
+Outgoing,Pharmacology,Humanities,2
+Internal,Engineering and Technology,Humanities,2
+Internal,Mathematics,Nursing,2
+Outgoing,Science,Philosophy and Religion,2
+Outgoing,Science,Physics,2
+Outgoing,Economics and Finance,Humanities,2
+Incoming,Humanities,Medicine as a profession,2
+Outgoing,Philosophy and Religion,Dentistry,2
+Incoming,Humanities,Mathematics,2
+Internal,Medicine as a profession,History,1
+Incoming,Social Science,Humanities,1
+Outgoing,Nursing,Humanities,1
+Incoming,Dentistry,"Archaeology, Museology and Classics",1
+Outgoing,Geology,Humanities,1
+Internal,Literature and Linguistics,"Archaeology, Museology and Classics",1
+Internal,Humanities,Pharmacology,1
+Incoming,Medicine as a profession,Humanities,1
+Incoming,Engineering and Technology,Science,1
+Internal,Neuroscience,"Archaeology, Museology and Classics",1
+Internal,"Archaeology, Museology and Classics",Philosophy and Religion,1
+Internal,Nursing,"Archaeology, Museology and Classics",1
+Internal,"Archaeology, Museology and Classics",Study of Science,1
+Incoming,Economics and Finance,Humanities,1
+Incoming,Chemistry,Science,1
+Outgoing,Dentistry,Humanities,1
+Internal,Veterinary,Literature and Linguistics,1
+Internal,Humanities,Neuroscience,1
+Incoming,Humanities,Chemistry,1
+Incoming,Geology,Humanities,1
+Incoming,Biology,Science,1
+Outgoing,Science,Mathematics,1
+Incoming,Humanities,Geology,1
+Incoming,Humanities,History,1
+Outgoing,Humanities,Arts,1
+Incoming,Agriculture,Humanities,1
+Outgoing,Science,Study of Science,1
+Outgoing,Humanities,Multidisciplinary,1
+Outgoing,"Archaeology, Museology and Classics",Science,1
+Outgoing,Humanities,Neuroscience,1
+Outgoing,Science,Pharmacology,1
+Outgoing,Science,Medicine as a profession,1
+Outgoing,Literature and Linguistics,Humanities,1
+Internal,Philosophy and Religion,"Archaeology, Museology and Classics",1
+Outgoing,Science,Economics and Finance,1
+Incoming,Humanities,Philosophy and Religion,1
+Incoming,Humanities,Psychology,1
+Incoming,Humanities,Study of Science,1
+Outgoing,Literature and Linguistics,Science,1
+Internal,Dentistry,Economics and Finance,1
+Internal,Study of Science,"Archaeology, Museology and Classics",1
+Internal,Philosophy and Religion,Dentistry,1
+Outgoing,Study of Science,Science,1
+Outgoing,Psychology,Humanities,1
+Outgoing,Science,Literature and Linguistics,1

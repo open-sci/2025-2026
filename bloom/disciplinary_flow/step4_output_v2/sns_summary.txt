@@ -1,0 +1,62 @@
+============================================================
+1 SUMMARY - Row Count Comparison
+============================================================
+
+Original iris_oc_index rows:      931354
+Matched rows (with venues):       897919 (96.41%)
+No-match rows (no venues):        33435 (3.59%)
+Total identified in tarfile:      931354 (100.00%)
+Skipped/Not found:                0 (0.00%)
+
+============================================================
+2 PARALLEL DISCIPLINARY ENRICHMENT COMPLETE
+============================================================
+
+Initial Records: 897919
+
+Records With ISSNs On Both Sides: 840660
+Records Without ISSNs: 57259
+
+Matched Records: 820375
+Unmatched Records: 20285
+
+Verification: No duplicates created during mapping.
+
+Citing Match Rate (SCImago): 92.50%
+Citing Match Rate (DOAJ): 33.95%
+
+Cited Match Rate (SCImago): 90.86%
+Cited Match Rate (DOAJ): 33.18%
+
+============================================================
+3 ADD LOC CATEGORY COMPLETE
+============================================================
+
+CSV loaded: 820375 rows; taxonomy: 29 Bloom categories
+Multidisciplinary: 70189 sides
+
+Done.
+  output_cat.csv : 687632 rows (83.8%) — both sides resolved
+  miss_cat.csv   : 132543 rows (16.2%) — at least one side missing
+  other.csv      : 200 rows (0.0%) — no missing side, at least one side with no match
+
+======================================================================
+AGGREGATION REPORT
+======================================================================
+
+Total input rows: 687,632
+
+BEFORE EXPANSION (Input File Counts):
+  Incoming:  339,864 (49.43%)
+  Outgoing:  306,265 (44.54%)
+  Internal:  41,503 (6.04%)
+  Total:     687,632
+
+AFTER EXPANSION (Individual Discipline Citations):
+  Incoming:  959,787 (47.73%)
+  Outgoing:  930,173 (46.26%)
+  Internal:  120,979 (6.02%)
+  Total:     2,010,939
+
+Expansion Ratio: 2.92x
+======================================================================
